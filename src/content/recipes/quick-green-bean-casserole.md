@@ -48,3 +48,7 @@ dietary:
 3. Wipe out the skillet. Heat the butter in the skillet over medium heat; when the foaming subsides, add the onion and cook, stirring occasionally, until the edges begin to brown, about 2 minutes. Stir in the garlic and the remaining tablespoon flour; toss in the green beans, thyme and bay leaves. Add the cream and chicken broth, increase the heat to medium-high, cover, and cook until the green beans are partly tender but still crisp at the center, about 4 minutes.
 4. Return the reserved mushrooms to the skillet and continue to cook, uncovered, until the green beans are tender and the sauce has thickened slightly, about 4 minutes.
 5. Off heat, discard the bay leaves and thyme sprigs; adjust the seasonings with salt and pepper. Transfer to a serving dish, sprinkle evenly with the crispy shallots, and serve.
+
+## Notes
+
+- Substituting store-bought fried onions for the homemade crispy shallots is totally fine.
