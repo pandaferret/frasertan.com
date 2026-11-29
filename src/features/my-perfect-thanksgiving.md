@@ -278,14 +278,14 @@ A timeline for a 5 pm dinner. The turkey has the oven at 275°F from 2:00 to abo
 - **1:15 pm, turkey:** heat the oven to 275°F on convection, rack in the middle position. Trim the crown, pat it dry, and season it.
 - **1:25 pm, turkey:** brown the crown in the Dutch oven, then brown the vegetables, garlic, thyme and bay leaf separately, 24 to 32 minutes in all.
 - **2:00 pm, turkey:** seal with foil and the lid and move it to the oven. The recipe says 1½ to 1¾ hours for a 6 to 7 lb breast, so start checking a smaller crown early. It's done at 160 to 165°F.
+- **3:00 pm, sweet potatoes:** combine them with the butter, cream, salt and sugar, cover, and cook on low for 35 to 45 minutes. Mash them, stir in the pepper, and keep them covered on the lowest heat, stirring now and then. Add a splash of cream if they stiffen.
 - **3:30 pm, turkey:** take it out, move it to a cutting board, and tent it with foil to rest. Turn the oven up to 350°F.
 - **3:30 pm, gravy:** about 30 minutes, done around 4:00. Simmer the pot juices and vegetables until almost all the liquid has evaporated, 15 to 20 minutes. Stir in the flour and cook until browned, 2 to 5 minutes. Whisk in the turkey stock and simmer until thickened, about 2½ cups, 10 to 15 minutes. Keep it warm.
 - **3:45 pm, stuffing:** bake the dish from the fridge until crusty on top and hot through, 25 to 40 minutes. Starting cold, it may need the longer end.
-- **4:00 pm, sweet potatoes:** combine them with the butter, cream, salt and sugar, cover, and cook on low for 35 to 45 minutes.
 - **4:15 pm, potatoes:** drain the potatoes cut on T-1, cover with fresh water, bring to a boil, and boil until tender, about 15 minutes.
 - **4:30 pm, green beans:** cook the onion, garlic and flour, add the beans, thyme, bay leaves, cream and stock, then finish with the mushrooms from T-1, about 10 minutes in all.
 - **4:30 pm, rolls and shallots:** once the stuffing is out, rewarm the rolls in the oven for a few minutes. Crisp the shallots in the oven too if they've softened.
-- **4:40 pm, mashes and gravy:** drain and mash the potatoes with the butter, milk, pepper, salt and sugar. Mash the sweet potatoes and stir in the pepper. Rewarm and strain the gravy.
+- **4:40 pm, mashes and gravy:** drain and mash the potatoes with the butter, milk, pepper, salt and sugar. Give the sweet potatoes a stir. Rewarm and strain the gravy.
 - **4:45 pm, to the table:** carve the turkey, top the green beans with the crispy shallots, and put out the jellied cranberry sauce and the rolls.
 - **5:00 pm:** dinner.
 - **Dessert:** if making the tiramisù, dust it with the crushed freeze-dried strawberries right before serving.
