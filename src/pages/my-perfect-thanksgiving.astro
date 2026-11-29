@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Content } from "../features/my-perfect-thanksgiving.md";
+---
+
+<BaseLayout
+  title="My Perfect Thanksgiving"
+  description="My ideal Thanksgiving menu, shopping list and day-by-day cooking plan."
+  breadcrumbs={[
+    { label: "Home", href: "/" },
+    { label: "Recipes", href: "/recipes/" },
+    { label: "My Perfect Thanksgiving" },
+  ]}
+>
+  <article class="thanksgiving">
+    <h1>My Perfect Thanksgiving</h1>
+    <Content />
+  </article>
+</BaseLayout>
+
+<style>
+  .thanksgiving :global(ul.contains-task-list) {
+    list-style: none;
+    padding-left: 0.25rem;
+  }
+  .thanksgiving :global(.task-list-item input) {
+    margin-right: 0.5rem;
+  }
+  .thanksgiving :global(h3) {
+    margin-top: 1.75rem;
+  }
+</style>
