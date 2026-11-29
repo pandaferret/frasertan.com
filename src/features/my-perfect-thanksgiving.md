@@ -109,7 +109,7 @@ Cranberry Tiramisù:
 - [ ] Olive oil, 2 tbsp, and vegetable oil, 5 tbsp
 - [ ] Vanilla extract, 1 tbsp, if making the tiramisù
 
-## Cooking protocol
+## Cooking timeline
 
 The turkey drives the schedule: buy a whole bird, thaw it in the fridge, and break it down yourself. Day 0 is Thanksgiving Day, T-1 is the day before, and so on.
 
