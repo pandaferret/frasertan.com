@@ -50,6 +50,11 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
   }
   .thanksgiving :global(.task-list-item input) {
     margin-right: 0.5rem;
+    cursor: pointer;
+  }
+  .thanksgiving :global(.task-list-item:has(input:checked)) {
+    color: #999;
+    text-decoration: line-through;
   }
   .thanksgiving :global(h3) {
     margin-top: 1.75rem;
@@ -68,4 +73,77 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
       gap: 0;
     }
   }
+  .thanksgiving :global(.timeline-tabs) {
+    display: flex;
+    gap: 0.4rem;
+    margin: 1rem 0 0.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .thanksgiving :global(.timeline-tabs button) {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    background: none;
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+  .thanksgiving :global(.timeline-tabs button[aria-selected="true"]) {
+    background: var(--color-heading);
+    border-color: var(--color-heading);
+    color: #fff;
+  }
+  .thanksgiving :global(.timeline-panel[hidden]) {
+    display: none;
+  }
 </style>
+
+<script>
+  // Markdown task lists render disabled checkboxes. Make the shopping list
+  // checkable and remember what's ticked in this browser.
+  const KEY = "my-perfect-thanksgiving:checked";
+  document.addEventListener("astro:page-load", () => {
+    // Three-day / two-day prep tabs.
+    const tabs = [
+      ...document.querySelectorAll<HTMLButtonElement>(
+        ".thanksgiving .timeline-tabs button",
+      ),
+    ];
+    const panels = [
+      ...document.querySelectorAll<HTMLElement>(
+        ".thanksgiving .timeline-panel",
+      ),
+    ];
+    for (const tab of tabs) {
+      tab.addEventListener("click", () => {
+        for (const t of tabs)
+          t.setAttribute("aria-selected", String(t === tab));
+        for (const p of panels)
+          p.hidden = p.dataset.panel !== tab.dataset.panel;
+      });
+    }
+
+    const boxes = [
+      ...document.querySelectorAll<HTMLInputElement>(
+        ".thanksgiving .task-list-item input[type=checkbox]",
+      ),
+    ];
+    if (boxes.length === 0) return;
+    let saved: number[] = [];
+    try {
+      saved = JSON.parse(localStorage.getItem(KEY) ?? "[]");
+    } catch {}
+    boxes.forEach((box, i) => {
+      box.disabled = false;
+      box.checked = saved.includes(i);
+      box.addEventListener("change", () => {
+        const checked = boxes.flatMap((b, n) => (b.checked ? [n] : []));
+        try {
+          localStorage.setItem(KEY, JSON.stringify(checked));
+        } catch {}
+      });
+    });
+  });
+</script>

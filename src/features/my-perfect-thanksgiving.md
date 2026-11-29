@@ -146,6 +146,13 @@ Cranberry Tiramisù:
 
 The turkey drives the schedule: buy a whole bird, thaw it in the fridge, and break it down yourself. Day 0 is Thanksgiving Day, T-1 is the day before, and so on.
 
+<div class="timeline-tabs" role="tablist" aria-label="Cooking timeline">
+<button type="button" role="tab" aria-selected="true" data-panel="full">Three-day prep</button>
+<button type="button" role="tab" aria-selected="false" data-panel="compact">Two-day prep</button>
+</div>
+
+<div class="timeline-panel" data-panel="full" role="tabpanel">
+
 ### T-6
 
 **For the turkey:**
@@ -291,3 +298,114 @@ A timeline for a 5 pm dinner. The turkey has the oven at 275°F from 2:00 to abo
 - **4:50 pm, rolls:** rewarm them in the oven next to the green beans for the last few minutes.
 - **5:00 pm:** take out the green beans, put out the rolls, and serve dinner.
 - **Dessert:** if making the tiramisù, dust it with the crushed freeze-dried strawberries right before serving.
+
+</div>
+
+<div class="timeline-panel" data-panel="compact" role="tabpanel" hidden>
+
+Everything happens in the last two days. On T-1, break down the turkey, do the mise en place, bake the desserts, and start the stock in the evening so it cooks overnight. On Day 0, make the stuffing and the green bean sauce with the fresh stock in the morning, then follow the same afternoon as the three-day prep.
+
+### T-5
+
+**For the turkey:**
+
+- Buy a whole turkey, 11 to 12 lb. The crown will be smaller than the recipe's 6 to 7 lb breast, so shorten the cooking time as the recipe suggests.
+
+### T-4
+
+**For the turkey:**
+
+- Start thawing it in the fridge. The usual rule is about 1 day per 4 to 5 lb, so it should be thawed by T-1, when you break it down.
+
+### T-1
+
+Today is mise en place plus all the baking. Ingredients share a container when they go into the pot at the same step. Garlic and fresh herbs wait until Day 0, since they don't keep well once prepped.
+
+**For the turkey:**
+
+- Break it down into legs, wings, frame, and the bone-in breast (the turkey crown).
+- Freeze the legs (thighs and drumsticks) for later.
+- Hold the crown wrapped, on the bottom shelf of the fridge (40°F or colder), until Day 0.
+- Prep 1 onion, 1 carrot and 1 celery rib, chopped medium, and store them in the same container with 1 bay leaf.
+- Measure ¼ cup flour for the gravy and store it separately.
+
+**For the pumpkin pie:**
+
+- Make a half batch of Foolproof Pie Dough and chill it until firm, at least 45 minutes.
+- Roll it out, fit it into the pie plate, chill it again, and par-bake it.
+- Fill it and bake the Classic Pumpkin Pie.
+
+**For the apple pie (optional):**
+
+- Make the dough from the Classic Apple Pie recipe and chill it until firm.
+- Zest and juice the lemon, then peel and slice the apples and toss them with the sugar, flour, salt and spices.
+- Assemble and bake the Classic Apple Pie, then let it cool. It's best at room temperature.
+
+**For the cranberry tart (if making):**
+
+- Make the Cranberry Tart and refrigerate it.
+
+**For the cranberry tiramisù (if making):**
+
+- Make the cranberry filling (step 1 of the recipe) in the morning and let it chill.
+- Later in the day, make the mascarpone cream and the ladyfinger soak, layer them with the cranberry filling, and refrigerate.
+- Save the freeze-dried strawberry dusting for Day 0.
+
+**For the pumpkin rolls:**
+
+- Make the dough and let it rise until doubled, 1½ to 2 hours.
+- Punch down, roll out, cut the rolls, and let them rise again until doubled.
+- Bake at 350°F until golden, about 25 minutes. Cool and store airtight.
+
+**For the stuffing:**
+
+- Prep 2 cups chopped onions and 1 cup finely chopped celery and store in the same container.
+- Measure the dried sage, dried thyme, salt, pepper, nutmeg and cloves and store in the same small container.
+- Cut 1 lb sourdough into ½ inch cubes. Toast them on sheet pans at 400°F until golden, 10 to 15 minutes, stirring once. Let them cool completely, then store them airtight at room temperature.
+
+**For the green bean casserole:**
+
+- Trim and halve the green beans. Blanch them in salted boiling water until crisp-tender, about 6 minutes, then plunge them into ice water, dry them on a towel, and refrigerate.
+- Make the topping crumbs: pulse the bread, softened butter, salt and pepper in the food processor until coarse. Refrigerate them airtight, and keep the fried onions separate.
+- Break the mushrooms into ½ inch pieces and refrigerate them. Measure 3 tbsp flour and store it separately.
+
+**For the black pepper mashed potatoes:**
+
+- Measure the black pepper, salt and sugar and store in the same small container.
+- Cut the potatoes into 1 inch chunks, cover them with cold water, and refrigerate.
+
+**For the mashed sweet potatoes:**
+
+- Prep 4 tbsp butter cut into 4 pieces, 2 tbsp cream, the salt and sugar, and store in the same container in the fridge.
+- Peel the sweet potatoes, quarter them lengthwise, and slice ¼ inch thick. Store them dry, not in water.
+
+**For the turkey stock (evening):**
+
+- Put the wings and frame in the Instant Pot with 2 onions, halved, and 2 carrots and 2 ribs celery, cut into 2 to 3 inch pieces.
+- Cover with water up to the max line and slow cook for 12 hours, overnight.
+
+### Day 0
+
+A timeline for a 5 pm dinner. The morning uses the fresh stock; the afternoon is the same as the three-day prep.
+
+- **9:00 am, stock:** strain it. You need about 7 cups: about 1½ for the stuffing, 1½ for the green beans, and the rest for the turkey and gravy. Refrigerate what you won't use this morning.
+- **9:15 am, stuffing:** mince the parsley and dice the apples. Make Sausage and Apple Stuffing through step 5 with the toasted cubes, toss it with the stock, spread it in a buttered baking dish, cover, and refrigerate until it bakes.
+- **10:30 am, green beans:** mince 3 garlic cloves. Make the sauce: cook the mushrooms and garlic in the butter with salt and pepper until the liquid evaporates, stir in the flour for 1 minute, then whisk in 1½ cups stock and the cream and simmer until reduced to about 3½ cups. Stir in the blanched beans, spread them in the 13x9 dish, cover, and refrigerate.
+- **12:45 pm, prep:** crush 6 garlic cloves for the turkey. Set out the thyme.
+- **1:15 pm, turkey:** heat the oven to 275°F on convection, rack in the middle position. Trim the crown, pat it dry, and season it.
+- **1:25 pm, turkey:** brown the crown in the Dutch oven, then brown the vegetables, garlic, thyme and bay leaf separately, 24 to 32 minutes in all.
+- **2:00 pm, turkey:** seal with foil and the lid and move it to the oven. Start checking a smaller crown early. It's done at 160 to 165°F.
+- **3:00 pm, sweet potatoes:** combine them with the butter, cream, salt and sugar, cover, and cook on low for 35 to 45 minutes. Mash them, stir in the pepper, and keep them covered on the lowest heat.
+- **3:30 pm, turkey:** take it out and tent it with foil to rest. Turn the oven up to 350°F.
+- **3:30 pm, gravy:** reduce the pot juices, brown the flour, whisk in the stock, and simmer until thickened, about 30 minutes in all. Keep it warm.
+- **3:45 pm, stuffing:** bake the dish until crusty on top and hot through, 25 to 40 minutes.
+- **4:15 pm, potatoes:** drain, cover with fresh water, and boil until tender, about 15 minutes.
+- **4:25 pm, green beans:** once the stuffing is out, turn the oven up to 425°F. Toss the crumbs with the fried onions.
+- **4:35 pm, green beans:** bake the casserole for 10 minutes, then sprinkle on the topping and bake until golden and bubbling, about 15 minutes more.
+- **4:40 pm, mashes and gravy:** mash the potatoes with the butter, milk, pepper, salt and sugar. Stir the sweet potatoes. Rewarm and strain the gravy.
+- **4:45 pm, to the table:** carve the turkey and put out the jellied cranberry sauce.
+- **4:50 pm, rolls:** rewarm them in the oven next to the green beans.
+- **5:00 pm:** take out the green beans, put out the rolls, and serve dinner.
+- **Dessert:** if making the tiramisù, dust it with the crushed freeze-dried strawberries right before serving.
+
+</div>
