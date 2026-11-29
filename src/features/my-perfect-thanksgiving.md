@@ -113,7 +113,7 @@ The turkey drives the schedule: buy a whole bird, thaw it in the fridge, and bre
 
 ### T-2
 
-Today is also mise en place: chop the vegetables and measure everything else into containers. Ingredients share a container when they go into the pot at the same step. Garlic and fresh herbs wait until the day each dish is cooked, since they don't keep well once prepped.
+Today is mise en place: chop the vegetables and measure everything else into containers. Ingredients share a container when they go into the pot at the same step. Garlic and fresh herbs wait until the day each dish is cooked, since they don't keep well once prepped.
 
 **For the turkey:**
 
