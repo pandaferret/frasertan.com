@@ -1,0 +1,71 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Content } from "../features/my-perfect-thanksgiving.md";
+---
+
+<BaseLayout
+  title="My Perfect Thanksgiving"
+  description="My ideal Thanksgiving menu, shopping list and day-by-day cooking plan."
+  breadcrumbs={[
+    { label: "Home", href: "/" },
+    { label: "Recipes", href: "/recipes/" },
+    { label: "Thanksgiving", href: "/tags/seasonal-treats/#sub-thanksgiving" },
+    { label: "My Perfect Thanksgiving" },
+  ]}
+>
+  <article class="thanksgiving">
+    <h1>My Perfect Thanksgiving</h1>
+    <Content />
+  </article>
+</BaseLayout>
+
+<style>
+  .thanksgiving :global(ul.contains-task-list) {
+    list-style: none;
+    padding-left: 0.25rem;
+  }
+  .thanksgiving :global(.task-list-item) {
+    break-inside: avoid;
+    margin-bottom: 0.25rem;
+    /* Wrapped lines line up with the text, not the checkbox. */
+    padding-left: 1.6rem;
+    text-indent: -1.6rem;
+  }
+  /* Two columns of shopping lists; each list stays whole in one column. */
+  .thanksgiving :global(.shopping-columns) {
+    columns: 2;
+    column-gap: 2.5rem;
+  }
+  .thanksgiving :global(.shop-section) {
+    break-inside: avoid;
+    padding-top: 1.25rem;
+  }
+  .thanksgiving :global(.shop-section > :first-child) {
+    margin-top: 0;
+  }
+  @media (max-width: 600px) {
+    .thanksgiving :global(.shopping-columns) {
+      columns: 1;
+    }
+  }
+  .thanksgiving :global(.task-list-item input) {
+    margin-right: 0.5rem;
+  }
+  .thanksgiving :global(h3) {
+    margin-top: 1.75rem;
+  }
+  .thanksgiving :global(.menu-columns) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .thanksgiving :global(.menu-columns h3) {
+    margin-top: 0.5rem;
+  }
+  @media (max-width: 600px) {
+    .thanksgiving :global(.menu-columns) {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+</style>

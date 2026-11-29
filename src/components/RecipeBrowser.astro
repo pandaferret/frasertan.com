@@ -18,6 +18,9 @@ interface Props {
   searchLabel: string;
   // Add an "Other" tab for recipes that fit none of the groups.
   showOther?: boolean;
+  // A link to a feature page, shown above the recipes while its tab is
+  // selected (e.g. My Perfect Thanksgiving under the Thanksgiving tab).
+  features?: Record<string, { href: string; label: string }>;
 }
 
 const {
@@ -27,6 +30,7 @@ const {
   filter,
   searchLabel,
   showOther = true,
+  features = {},
 } = Astro.props;
 
 const slugify = (s: string) => s.toLowerCase().replace(/ /g, "-");
@@ -91,6 +95,14 @@ const tabs = [
         ))}
       </nav>
     )
+  }
+
+  {
+    Object.entries(features).map(([tab, feature]) => (
+      <p class="browser-feature" data-feature-tab={slugify(tab)} hidden>
+        <a href={feature.href}>{feature.label} &rarr;</a>
+      </p>
+    ))
   }
 
   <p class="browser-count" aria-live="polite">
@@ -186,7 +198,15 @@ const tabs = [
     font-size: 0.85rem;
     color: #999;
   }
+  .browser-feature {
+    margin: 1rem 0 0;
+    padding: 0.75rem 1rem;
+    background: var(--color-bg-alt);
+    border-radius: 10px;
+    font-weight: 600;
+  }
   .recipe-item[hidden],
+  .browser-feature[hidden],
   .browser-empty[hidden] {
     display: none;
   }
@@ -238,6 +258,9 @@ const tabs = [
     const items = [...root.querySelectorAll<HTMLElement>(".recipe-item")];
     const count = root.querySelector<HTMLElement>(".browser-count")!;
     const empty = root.querySelector<HTMLElement>(".browser-empty")!;
+    const featureLinks = [
+      ...root.querySelectorAll<HTMLElement>(".browser-feature"),
+    ];
     const { filterName, filterValue } = root.dataset;
     const filters = filterName ? { [filterName]: filterValue! } : {};
 
@@ -259,6 +282,7 @@ const tabs = [
         t.classList.toggle("is-active", t.dataset.tab === tab);
         t.setAttribute("aria-current", String(t.dataset.tab === tab));
       }
+      for (const f of featureLinks) f.hidden = f.dataset.featureTab !== tab;
       // On phones the tab row scrolls sideways; bring the selected tab into
       // view (centered) so a tab picked from a link isn't hidden off-screen.
       const active = tabs.find((t) => t.dataset.tab === tab);

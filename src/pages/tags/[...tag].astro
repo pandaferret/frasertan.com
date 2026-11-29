@@ -37,6 +37,19 @@ const subtags: Record<string, string[]> = {
   ],
 };
 
+// Feature pages linked above the recipes while their tab is selected.
+const features: Record<
+  string,
+  Record<string, { href: string; label: string }>
+> = {
+  "Seasonal Treats": {
+    Thanksgiving: {
+      href: "/my-perfect-thanksgiving/",
+      label: "My Perfect Thanksgiving: menu, shopping list and cooking plan",
+    },
+  },
+};
+
 const { tagName } = Astro.props;
 const recipes = await getCollection("recipes");
 const tagged = recipes
@@ -58,6 +71,7 @@ const tagged = recipes
     groups={subtags[tagName] ?? []}
     groupsOf={(r) => r.data.tags ?? []}
     showOther={false}
+    features={features[tagName]}
     filter={{ name: "tag", value: tagName }}
     searchLabel={`Search ${tagName.toLowerCase()}`}
   />
