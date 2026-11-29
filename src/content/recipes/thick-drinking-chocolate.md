@@ -41,3 +41,4 @@ dietary:
 - Most of the flavor comes from the chocolate, so use a bar you'd happily eat on its own.
 - Leave out the cornstarch for a lighter, Parisian-style drink.
 - Add a pinch of cinnamon and cayenne for a Mexican-style version, or top with lightly whipped, unsweetened cream.
+- Eric makes this pretty bitter, so I like it with a dollop of sweetened whipped cream. It's like a chocolate affogato that way!
