@@ -147,8 +147,8 @@ Cranberry Tiramisù:
 The turkey drives the schedule: buy a whole bird, thaw it in the fridge, and break it down yourself. Day 0 is Thanksgiving Day, T-1 is the day before, and so on.
 
 <div class="timeline-tabs" role="tablist" aria-label="Cooking timeline">
-<button type="button" role="tab" aria-selected="true" data-panel="full">Full timeline</button>
-<button type="button" role="tab" aria-selected="false" data-panel="compact">Compact timeline</button>
+<button type="button" role="tab" aria-selected="true" data-panel="full">Three-day prep</button>
+<button type="button" role="tab" aria-selected="false" data-panel="compact">Two-day prep</button>
 </div>
 
 <div class="timeline-panel" data-panel="full" role="tabpanel">
@@ -303,19 +303,19 @@ A timeline for a 5 pm dinner. The turkey has the oven at 275°F from 2:00 to abo
 
 <div class="timeline-panel" data-panel="compact" role="tabpanel" hidden>
 
-Everything happens in the last two days. On T-1, break down the turkey, do the mise en place, bake the desserts, and start the stock in the evening so it cooks overnight. On Day 0, make the stuffing and the green bean sauce with the fresh stock in the morning, then follow the same afternoon as the full timeline.
-
-### T-6
-
-**For the turkey:**
-
-- Buy a whole turkey, 11 to 12 lb. The crown will be smaller than the recipe's 6 to 7 lb breast, so shorten the cooking time as the recipe suggests.
+Everything happens in the last two days. On T-1, break down the turkey, do the mise en place, bake the desserts, and start the stock in the evening so it cooks overnight. On Day 0, make the stuffing and the green bean sauce with the fresh stock in the morning, then follow the same afternoon as the three-day prep.
 
 ### T-5
 
 **For the turkey:**
 
-- Start thawing it in the fridge. The usual rule is about 1 day per 4 to 5 lb, so it should be thawed by T-2.
+- Buy a whole turkey, 11 to 12 lb. The crown will be smaller than the recipe's 6 to 7 lb breast, so shorten the cooking time as the recipe suggests.
+
+### T-4
+
+**For the turkey:**
+
+- Start thawing it in the fridge. The usual rule is about 1 day per 4 to 5 lb, so it should be thawed by T-1, when you break it down.
 
 ### T-1
 
@@ -386,7 +386,7 @@ Today is mise en place plus all the baking. Ingredients share a container when t
 
 ### Day 0
 
-A timeline for a 5 pm dinner. The morning uses the fresh stock; the afternoon is the same as the full timeline.
+A timeline for a 5 pm dinner. The morning uses the fresh stock; the afternoon is the same as the three-day prep.
 
 - **9:00 am, stock:** strain it. You need about 7 cups: about 1½ for the stuffing, 1½ for the green beans, and the rest for the turkey and gravy. Refrigerate what you won't use this morning.
 - **9:15 am, stuffing:** mince the parsley and dice the apples. Make Sausage and Apple Stuffing through step 5 with the toasted cubes, toss it with the stock, spread it in a buttered baking dish, cover, and refrigerate until it bakes.

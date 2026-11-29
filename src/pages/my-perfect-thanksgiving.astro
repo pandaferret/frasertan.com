@@ -105,7 +105,7 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
   // checkable and remember what's ticked in this browser.
   const KEY = "my-perfect-thanksgiving:checked";
   document.addEventListener("astro:page-load", () => {
-    // Full / compact timeline tabs.
+    // Three-day / two-day prep tabs.
     const tabs = [
       ...document.querySelectorAll<HTMLButtonElement>(
         ".thanksgiving .timeline-tabs button",
