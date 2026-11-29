@@ -296,70 +296,28 @@ Everything happens in the last two days. On T-1, break down the turkey, do the m
 
 ### T-1
 
-Today is mise en place plus all the baking. Ingredients share a container when they go into the pot at the same step. Garlic and fresh herbs wait until Day 0, since they don't keep well once prepped.
+A timeline for the day before. Mise en place and all the baking happen today, and the stock starts at night. Garlic and fresh herbs wait until Day 0, since they don't keep well once prepped.
 
-**For the turkey:**
-
-- Break it down into legs, wings, frame, and the bone-in breast (the turkey crown).
-- Freeze the legs (thighs and drumsticks) for later.
-- Hold the crown wrapped, on the bottom shelf of the fridge (40°F or colder), until Day 0.
-- Prep 1 onion, 1 carrot and 1 celery rib, chopped medium, and store them in the same container with 1 bay leaf.
-- Measure ¼ cup flour for the gravy and store it separately.
-
-**For the pumpkin pie:**
-
-- Make a half batch of Foolproof Pie Dough and chill it until firm, at least 45 minutes.
-- Roll it out, fit it into the pie plate, chill it again, and par-bake it.
-- Fill it and bake the Classic Pumpkin Pie.
-
-**For the apple pie (optional):**
-
-- Make the dough from the Classic Apple Pie recipe and chill it until firm.
-- Zest and juice the lemon, then peel and slice the apples and toss them with the sugar, flour, salt and spices.
-- Assemble and bake the Classic Apple Pie, then let it cool. It's best at room temperature.
-
-**For the cranberry tart (if making):**
-
-- Make the Cranberry Tart and refrigerate it.
-
-**For the cranberry tiramisù (if making):**
-
-- Make the cranberry filling (step 1 of the recipe) in the morning and let it chill.
-- Later in the day, make the mascarpone cream and the ladyfinger soak, layer them with the cranberry filling, and refrigerate.
-- Save the freeze-dried strawberry dusting for Day 0.
-
-**For the pumpkin rolls:**
-
-- Make the dough and let it rise until doubled, 1½ to 2 hours.
-- Punch down, roll out, cut the rolls, and let them rise again until doubled.
-- Bake at 350°F until golden, about 25 minutes. Cool and store airtight.
-
-**For the stuffing:**
-
-- Prep 2 cups chopped onions and 1 cup finely chopped celery and store in the same container.
-- Measure the dried sage, dried thyme, salt, pepper, nutmeg and cloves and store in the same small container.
-- Cut 1 lb sourdough into ½ inch cubes. Toast them on sheet pans at 400°F until golden, 10 to 15 minutes, stirring once. Let them cool completely, then store them airtight at room temperature.
-
-**For the green bean casserole:**
-
-- Trim and halve the green beans. Blanch them in salted boiling water until crisp-tender, about 6 minutes, then plunge them into ice water, dry them on a towel, and refrigerate.
-- Make the topping crumbs: pulse the bread, softened butter, salt and pepper in the food processor until coarse. Refrigerate them airtight, and keep the fried onions separate.
-- Break the mushrooms into ½ inch pieces and refrigerate them. Measure 3 tbsp flour and store it separately.
-
-**For the black pepper mashed potatoes:**
-
-- Measure the black pepper, salt and sugar and store in the same small container.
-- Cut the potatoes into 1 inch chunks, cover them with cold water, and refrigerate.
-
-**For the mashed sweet potatoes:**
-
-- Prep 4 tbsp butter cut into 4 pieces, 2 tbsp cream, the salt and sugar, and store in the same container in the fridge.
-- Peel the sweet potatoes, quarter them lengthwise, and slice ¼ inch thick. Store them dry, not in water.
-
-**For the turkey stock (evening):**
-
-- Put the wings and frame in the Instant Pot with 2 onions, halved, and 2 carrots and 2 ribs celery, cut into 2 to 3 inch pieces.
-- Cover with water up to the max line and slow cook for 12 hours, overnight.
+- **8:00 am, pie doughs:** make a half batch of Foolproof Pie Dough for the pumpkin pie and, if making it, the Classic Apple Pie dough. Chill them for 1 hour.
+- **8:30 am, turkey:** break it down into legs, wings, frame, and the bone-in breast (the crown). Freeze the legs, refrigerate the wings and frame for the stock, and hold the crown wrapped on the bottom shelf of the fridge until Day 0. Prep 1 onion, 1 carrot and 1 celery rib, chopped medium, in one container with 1 bay leaf, and measure ¼ cup flour for the gravy.
+- **9:15 am, cranberry tiramisù (if making):** make the cranberry filling (step 1) and let it cool.
+- **9:30 am, pumpkin pie:** roll out the dough, fit it into the pie plate, and freeze it for 30 minutes. Heat the oven to 425°F, rack in the middle, and mix the filling.
+- **10:00 am, rolls:** make the pumpkin roll dough, knead it, and let it rise until doubled, 1½ to 2 hours.
+- **10:00 am, pumpkin pie:** par-bake the shell with foil and weights for 15 minutes, then without them until light golden, 4 to 7 minutes more.
+- **10:25 am, pumpkin pie:** fill the warm shell. Bake at 425°F for 15 minutes, then at 350°F until a knife near the center comes out clean, about 40 minutes.
+- **10:30 am, apple pie (optional):** roll out both crusts, line the pie plate, and chill them for 30 minutes. Zest and juice the lemon, peel and slice the apples, and toss them with the sugar, flour, salt and spices.
+- **11:00 am, green beans:** trim and halve the beans, blanch them for about 6 minutes, plunge them into ice water, dry them, and refrigerate. Make the topping crumbs and refrigerate them. Break the mushrooms into ½ inch pieces and measure 3 tbsp flour.
+- **11:20 am, pumpkin pie:** take it out and cool it on a rack for 2 hours, then refrigerate.
+- **11:20 am, apple pie (optional):** put a rimmed baking sheet on the lowest rack and heat the oven to 500°F. Assemble the pie, crimp it, cut the slits, and brush it with egg white and sugar.
+- **11:40 am, apple pie (optional):** bake on the hot sheet at 425°F for 25 minutes, then at 375°F until the juices bubble, 30 to 35 minutes more. Cool it on a rack for 4 hours.
+- **11:45 am, rolls:** punch down the dough, roll it 1 inch thick, cut the rolls, and let them rise until doubled, about an hour.
+- **12:55 pm, rolls:** heat the oven to 350°F and bake the rolls until golden, about 25 minutes. Cool and store airtight.
+- **1:30 pm, stuffing:** heat the oven to 400°F. Cut 1 lb sourdough into ½ inch cubes and toast them until golden, 10 to 15 minutes, stirring once. Cool and store them airtight. Prep 2 cups chopped onions and 1 cup finely chopped celery in one container, and measure the dried herbs and spices into another.
+- **2:30 pm, cranberry tiramisù (if making):** make the custard and whip the cream, make the ladyfinger soak, layer it all with the cranberry filling, and refrigerate. It needs at least 6 hours.
+- **2:30 pm, cranberry tart (if making instead):** roast and skin the hazelnuts at 325°F, make the crust, press it into the tart pan, and freeze it for 30 minutes. Bake the shell at 350°F for about 15 minutes and let it cool. Make the cranberry curd, cool it, fill the shell, and bake at 350°F for 10 minutes to set. Cool it on a rack and keep it at room temperature.
+- **4:00 pm, potatoes:** cut them into 1 inch chunks, cover with cold water, and refrigerate. Measure the black pepper, salt and sugar into a small container.
+- **4:15 pm, sweet potatoes:** prep 4 tbsp butter cut into 4 pieces, 2 tbsp cream, the salt and sugar in one container in the fridge. Peel the sweet potatoes, quarter them lengthwise, and slice ¼ inch thick. Store them dry, not in water.
+- **9:00 pm, turkey stock:** put the wings and frame in the Instant Pot with 2 onions, halved, and 2 carrots and 2 ribs celery, cut into 2 to 3 inch pieces. Cover with water up to the max line and slow cook for 12 hours, overnight.
 
 ### Day 0
 
