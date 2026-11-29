@@ -233,50 +233,27 @@ Today is mise en place: chop the vegetables and measure everything else into con
 
 ### T-1
 
-**For the stuffing:**
+A timeline for the day before. The oven runs from morning to early afternoon for the pies and rolls, and the stovetop work fits around it.
 
-- Mince the parsley and dice the apples.
-- Make the stuffing through step 5 of Sausage and Apple Stuffing (the cubes are already toasted): cook the sausage, apples, onions and celery with the herbs and spices.
-- Toss the sausage mixture with the bread and the turkey stock, mix in the extra stock, and spread it in a buttered baking dish.
-- Cover and refrigerate the dish until Day 0.
-
-**For the pumpkin pie:**
-
-- Par-bake the frozen shell from T-2.
-- Fill it and bake the Classic Pumpkin Pie.
-
-**For the apple pie (optional):**
-
-- Let the frozen dough from T-2 thaw until it rolls out easily.
-- Zest and juice the lemon, then peel and slice the apples and toss them with the filling mix.
-- Assemble and bake the Classic Apple Pie, then let it cool. It's best at room temperature.
-
-**For the pumpkin rolls:**
-
-- Make the dough and let it rise until doubled, 1½ to 2 hours.
-- Punch down, roll out, cut the rolls, and let them rise again until doubled.
-- Bake at 350°F until golden, about 25 minutes. Cool and store airtight.
-
-**For the green bean casserole:**
-
-- Make the topping crumbs: pulse the bread, softened butter, salt and pepper in the food processor until coarse. Refrigerate them airtight, and keep the fried onions separate until Day 0.
-- Blanch the green beans in salted boiling water until crisp-tender, about 6 minutes, then plunge them into ice water and dry them on a towel.
-- Make the sauce: cook the mushrooms (broken into ½ inch pieces) and 3 minced garlic cloves in the butter with salt and pepper until the liquid evaporates, stir in the flour for 1 minute, then whisk in 1½ cups turkey stock and the cream and simmer until reduced to about 3½ cups.
-- Cool the sauce, stir in the beans, spread them in the 13x9 dish, cover, and refrigerate.
-
-**For the black pepper mashed potatoes:**
-
-- Cut the potatoes into 1 inch chunks, cover them with cold water, and refrigerate.
-
-**For the cranberry tiramisù (if making):**
-
-- Make the mascarpone cream and the ladyfinger soak, layer them with the cranberry filling, and refrigerate.
-- Save the freeze-dried strawberry dusting for Day 0.
-
-**For the sweet potatoes (evening):**
-
-- Peel them, quarter lengthwise, and slice ¼ inch thick.
-- Store them dry, not in water.
+- **8:00 am, stock:** if the turkey stock from T-2 is done, strain it and refrigerate it.
+- **8:00 am, rolls:** make the pumpkin roll dough, knead it, and let it rise until doubled, 1½ to 2 hours.
+- **8:30 am, apple pie (optional):** take the frozen dough from T-2 out to thaw on the counter.
+- **9:00 am, pumpkin pie:** heat the oven to 425°F, rack in the middle. Line the frozen shell from T-2 with foil and pie weights.
+- **9:15 am, pumpkin pie:** par-bake the shell for 15 minutes, then remove the weights and bake until light golden, 4 to 7 minutes more. Meanwhile mix the filling.
+- **9:40 am, pumpkin pie:** pour the filling into the warm shell. Bake at 425°F for 15 minutes, then at 350°F until a knife near the center comes out clean, about 40 minutes.
+- **9:45 am, rolls:** punch down the dough, roll it 1 inch thick, cut the rolls, and let them rise until doubled, about an hour.
+- **10:30 am, apple pie (optional):** zest and juice the lemon, peel and slice the apples, and toss them with the filling mix. Roll out the dough, line the pie plate, and chill both crusts for 30 minutes.
+- **10:35 am, pumpkin pie:** take it out and cool it on a rack for 2 hours, then refrigerate.
+- **10:45 am, rolls:** bake at 350°F until golden, about 25 minutes. Cool and store airtight.
+- **11:00 am, green beans:** make the topping crumbs in the food processor and refrigerate them. Blanch the beans for about 6 minutes, plunge them into ice water, and dry them on a towel.
+- **11:15 am, apple pie (optional):** put a rimmed baking sheet on the lowest rack and heat the oven to 500°F. Assemble the pie, crimp it, cut the slits, and brush it with egg white and sugar.
+- **11:40 am, apple pie (optional):** bake on the hot sheet at 425°F for 25 minutes, then at 375°F until the juices bubble, 30 to 35 minutes more. Cool it on a rack for 4 hours.
+- **1:00 pm, stuffing:** mince the parsley and dice the apples. Cook the sausage, apples, onions and celery with the herbs and spices (steps 2 to 5), toss with the toasted cubes and the stock, mix in the extra stock, spread it in a buttered dish, cover, and refrigerate.
+- **2:15 pm, green beans:** mince 3 garlic cloves and make the sauce with 1½ cups turkey stock and the cream. Cool it, stir in the beans, spread them in the 13x9 dish, cover, and refrigerate.
+- **3:00 pm, cranberry tiramisù (if making):** make the custard and whip the cream, make the ladyfinger soak, layer it all with the cranberry filling, and refrigerate. It needs at least 6 hours.
+- **3:00 pm, cranberry tart (if making instead):** roast and skin the hazelnuts at 325°F, make the crust, press it into the tart pan, and freeze it for 30 minutes. Bake the shell at 350°F for about 15 minutes and let it cool. Make the cranberry curd, cool it, fill the shell, and bake at 350°F for 10 minutes to set. Cool it on a rack and keep it at room temperature.
+- **4:00 pm, potatoes:** cut them into 1 inch chunks, cover with cold water, and refrigerate.
+- **Evening, sweet potatoes:** peel them, quarter lengthwise, and slice ¼ inch thick. Store them dry, not in water.
 
 ### Day 0
 
