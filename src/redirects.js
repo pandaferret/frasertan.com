@@ -486,7 +486,10 @@ export const redirects = {
   "/pumpkin-sage-pasta-bake.html": "/recipes/pumpkin-sage-pasta-bake/",
   "/pumpkin-spice-whoopie-pies.html": "/recipes/pumpkin-spice-whoopie-pies/",
   "/pure-potato-latkes.html": "/recipes/pure-potato-latkes/",
-  "/quick-green-bean-casserole.html": "/recipes/quick-green-bean-casserole/",
+  "/quick-green-bean-casserole.html":
+    "/recipes/green-bean-casserole-cooks-illustrated/",
+  "/recipes/quick-green-bean-casserole":
+    "/recipes/green-bean-casserole-cooks-illustrated/",
   "/quick-maple-glazed-pork-chops.html":
     "/recipes/quick-maple-glazed-pork-chops/",
   "/quick-peasant-bread.html": "/recipes/quick-peasant-bread/",
