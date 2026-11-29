@@ -179,7 +179,7 @@ Today is mise en place: chop the vegetables and measure everything else into con
 
 - Prep 2 cups chopped onions and 1 cup finely chopped celery and store in the same container.
 - Measure the dried sage, dried thyme, salt, pepper, nutmeg and cloves and store in the same small container.
-- Cut 1 lb sourdough into ½ inch cubes and store separately.
+- Cut 1 lb sourdough into ½ inch cubes. Toast them on sheet pans at 400°F until golden, 10 to 15 minutes, stirring once. Let them cool completely, then store separately in an airtight container at room temperature.
 
 **For the green bean casserole:**
 
@@ -230,7 +230,7 @@ Today is mise en place: chop the vegetables and measure everything else into con
 **For the stuffing:**
 
 - Mince the parsley and dice the apples.
-- Make the stuffing through step 5 of Sausage and Apple Stuffing: toast the sourdough cubes, and cook the sausage, apples, onions and celery with the herbs and spices.
+- Make the stuffing through step 5 of Sausage and Apple Stuffing (the cubes are already toasted): cook the sausage, apples, onions and celery with the herbs and spices.
 - Toss the sausage mixture with the bread and the turkey stock, mix in the extra stock, and spread it in a buttered baking dish.
 - Cover and refrigerate the dish until Day 0.
 
