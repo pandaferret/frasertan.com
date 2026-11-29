@@ -50,6 +50,11 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
   }
   .thanksgiving :global(.task-list-item input) {
     margin-right: 0.5rem;
+    cursor: pointer;
+  }
+  .thanksgiving :global(.task-list-item:has(input:checked)) {
+    color: #999;
+    text-decoration: line-through;
   }
   .thanksgiving :global(h3) {
     margin-top: 1.75rem;
@@ -69,3 +74,31 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
     }
   }
 </style>
+
+<script>
+  // Markdown task lists render disabled checkboxes. Make the shopping list
+  // checkable and remember what's ticked in this browser.
+  const KEY = "my-perfect-thanksgiving:checked";
+  document.addEventListener("astro:page-load", () => {
+    const boxes = [
+      ...document.querySelectorAll<HTMLInputElement>(
+        ".thanksgiving .task-list-item input[type=checkbox]",
+      ),
+    ];
+    if (boxes.length === 0) return;
+    let saved: number[] = [];
+    try {
+      saved = JSON.parse(localStorage.getItem(KEY) ?? "[]");
+    } catch {}
+    boxes.forEach((box, i) => {
+      box.disabled = false;
+      box.checked = saved.includes(i);
+      box.addEventListener("change", () => {
+        const checked = boxes.flatMap((b, n) => (b.checked ? [n] : []));
+        try {
+          localStorage.setItem(KEY, JSON.stringify(checked));
+        } catch {}
+      });
+    });
+  });
+</script>
