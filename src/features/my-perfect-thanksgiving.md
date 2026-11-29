@@ -252,7 +252,7 @@ A timeline for the day before. The oven runs from morning to early afternoon for
 - **2:15 pm, green beans:** mince 3 garlic cloves and make the sauce with 1½ cups turkey stock and the cream. Cool it, stir in the beans, spread them in the 13x9 dish, cover, and refrigerate.
 - **3:00 pm, cranberry tiramisù (if making):** make the custard and whip the cream, make the ladyfinger soak, layer it all with the cranberry filling, and refrigerate. It needs at least 6 hours.
 - **3:00 pm, cranberry tart (if making instead):** roast and skin the hazelnuts at 325°F, make the crust, press it into the tart pan, and freeze it for 30 minutes. Bake the shell at 350°F for about 15 minutes and let it cool. Make the cranberry curd, cool it, fill the shell, and bake at 350°F for 10 minutes to set. Cool it on a rack and keep it at room temperature.
-- **4:00 pm, potatoes:** cut them into 1 inch chunks, cover with cold water, and refrigerate.
+- **Evening, potatoes:** cut them into 1 inch chunks, cover with cold water, and refrigerate.
 - **Evening, sweet potatoes:** peel them, quarter lengthwise, and slice ¼ inch thick. Store them dry, not in water.
 
 ### Day 0
