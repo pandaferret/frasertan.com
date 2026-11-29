@@ -11,7 +11,7 @@ We usually have a big Thanksgiving with family, and we share the cooking duties 
 - [Sausage and Apple Stuffing](/recipes/sausage-and-apple-stuffing/)
 - [Mashed Sweet Potatoes](/recipes/mashed-sweet-potatoes/)
 - [Black Pepper Mashed Potatoes](/recipes/black-pepper-mashed-potatoes/)
-- [Green Beans with Porcini Mushrooms](/recipes/green-beans-with-porcini-mushrooms/)
+- [Green Bean Casserole (Cook's Illustrated)](/recipes/green-bean-casserole-cooks-illustrated/)
 - Jellied cranberry sauce, from the can
 - [Pumpkin Rolls](/recipes/pumpkin-rolls/)
 
@@ -41,12 +41,12 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 - [ ] McIntosh apples, 2 lb (apple pie)
 - [ ] Potatoes, 2 lb (black pepper mash)
 - [ ] Sweet potatoes, 2 lb, 2 to 3 large (sweet potato mash)
-- [ ] Green beans or haricots verts, 2 lb, young (green beans)
-- [ ] Portobello or cremini mushrooms, 8 oz (green beans)
+- [ ] Green beans, 2 lb (green bean casserole)
+- [ ] White button mushrooms, 1 lb (green bean casserole)
 - [ ] Onions, 5 medium (stuffing 2, turkey stock 2, turkey 1)
 - [ ] Celery, 1 bunch (stuffing, turkey stock, turkey)
 - [ ] Carrots, 3 medium (turkey stock 2, turkey 1)
-- [ ] Garlic, 1 head, 6 cloves used (turkey)
+- [ ] Garlic, 1 head, 9 cloves used (turkey 6, green bean casserole 3)
 - [ ] Fresh thyme, 1 bunch (turkey, stuffing)
 - [ ] Fresh parsley, 1 bunch (stuffing)
 - [ ] Lemon, 1 (apple pie)
@@ -66,9 +66,9 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 
 ### Dairy and eggs
 
-- [ ] Unsalted butter, 6 sticks (apple pie 1½, black pepper mash 1, pumpkin rolls 1, pumpkin pie crust ¾, stuffing ¾, sweet potatoes ½, green beans ½)
+- [ ] Unsalted butter, 6¼ sticks (apple pie 1½, black pepper mash 1, pumpkin rolls 1, pumpkin pie crust ¾, stuffing ¾, sweet potatoes ½, green bean casserole 5 tbsp)
 - [ ] Eggs, 3 (pumpkin pie 2, apple pie 1 white)
-- [ ] Heavy cream, about 2¼ cups (green beans 2 cups, sweet potatoes 2 tbsp)
+- [ ] Heavy cream, about 1¾ cups (green bean casserole 1½ cups, sweet potatoes 2 tbsp)
 - [ ] Whole milk, about 1 cup (pumpkin rolls 1 cup, black pepper mash 2 tbsp)
 
 </div>
@@ -78,7 +78,8 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 ### Bakery and baking aisle
 
 - [ ] Sourdough bread, 1 lb (stuffing)
-- [ ] All-purpose or bread flour, about 12 cups: one 5 lb bag (pumpkin rolls 7 to 8 cups, apple pie crust 2½ cups, pumpkin pie crust 1¼ cups, turkey, green beans)
+- [ ] White sandwich bread, 4 slices (green bean casserole)
+- [ ] All-purpose or bread flour, about 12 cups: one 5 lb bag (pumpkin rolls 7 to 8 cups, apple pie crust 2½ cups, pumpkin pie crust 1¼ cups, turkey, green bean casserole)
 - [ ] Granulated sugar, about 2 cups (apple pie, pumpkin pie, both crusts, mashes)
 - [ ] Light brown sugar, 1 cup (pumpkin rolls)
 - [ ] Active dry yeast, 2 envelopes (pumpkin rolls)
@@ -94,8 +95,7 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 - [ ] Pure pumpkin, two 15 oz cans (pumpkin pie 1 can, pumpkin rolls 1 cup)
 - [ ] Evaporated milk, one 12 oz can (pumpkin pie)
 - [ ] Jellied cranberry sauce, 2 cans, such as Ocean Spray
-- [ ] Dried porcini mushrooms, 2 oz (green beans)
-- [ ] Crispy fried shallots, 1 container, from an Asian market (green beans)
+- [ ] Canned fried onions, 3 cups, about 6 oz, such as French's (green bean casserole)
 
 </div>
 
@@ -174,7 +174,7 @@ Today is mise en place: chop the vegetables and measure everything else into con
 
 - Put the wings and frame in the Instant Pot with 2 onions, halved, and 2 carrots and 2 ribs celery, cut into 2 to 3 inch pieces.
 - Cover with water up to the max line and slow cook for 12 hours.
-- Cool and refrigerate it. It keeps 3 to 4 days. Use it wherever the recipes call for chicken broth: about 5½ cups across the turkey and stuffing.
+- Cool and refrigerate it. It keeps 3 to 4 days. Use it wherever the recipes call for chicken broth: about 7 cups across the turkey, stuffing and green bean casserole.
 
 **For the stuffing:**
 
@@ -182,11 +182,10 @@ Today is mise en place: chop the vegetables and measure everything else into con
 - Measure the dried sage, dried thyme, salt, pepper, nutmeg and cloves and store in the same small container.
 - Cut 1 lb sourdough into ½ inch cubes. Toast them on sheet pans at 400°F until golden, 10 to 15 minutes, stirring once. Let them cool completely, then store separately in an airtight container at room temperature.
 
-**For the green beans with porcini:**
+**For the green bean casserole:**
 
-- Prep 8 oz sliced portobello or cremini mushrooms and store in their own container.
-- Prep 2 lb green beans, ends trimmed, and store in their own container.
-- Measure 2 tbsp flour and store separately.
+- Prep 2 lb green beans, ends trimmed and halved, and store in their own container.
+- Measure 3 tbsp flour and store separately.
 
 **For the mashed sweet potatoes:**
 
@@ -251,12 +250,12 @@ Today is mise en place: chop the vegetables and measure everything else into con
 - Punch down, roll out, cut the rolls, and let them rise again until doubled.
 - Bake at 350°F until golden, about 25 minutes. Cool and store airtight.
 
-**For the green beans with porcini:**
+**For the green bean casserole:**
 
-- Soak the porcini in 1 cup boiling water for 15 minutes, then drain, strain the soaking liquid through a coffee filter, and cut the porcini into strips.
-- Make the sauce: brown the fresh mushrooms and porcini in the butter with the salt, cook off the soaking liquid, stir in the flour for 2 minutes, then add the cream and simmer until thickened. Season with salt and pepper.
-- Blanch the green beans in salted boiling water for about 2 minutes, then plunge them into ice water and drain.
-- Toss the beans with the sauce, spread them in a buttered 13x9 dish, cover, and refrigerate. Leave the fried shallots off until baking.
+- Make the topping crumbs: pulse the bread, softened butter, salt and pepper in the food processor until coarse. Refrigerate them airtight, and keep the fried onions separate until Day 0.
+- Blanch the green beans in salted boiling water until crisp-tender, about 6 minutes, then plunge them into ice water and dry them on a towel.
+- Make the sauce: cook the mushrooms (broken into ½ inch pieces) and 3 minced garlic cloves in the butter with salt and pepper until the liquid evaporates, stir in the flour for 1 minute, then whisk in 1½ cups turkey stock and the cream and simmer until reduced to about 3½ cups.
+- Cool the sauce, stir in the beans, spread them in the 13x9 dish, cover, and refrigerate.
 
 **For the black pepper mashed potatoes:**
 
@@ -274,7 +273,7 @@ Today is mise en place: chop the vegetables and measure everything else into con
 
 ### Day 0
 
-A timeline for a 5 pm dinner. The turkey has the oven at 275°F from 2:00 to about 3:30, so the stuffing and green beans go in once the turkey comes out.
+A timeline for a 5 pm dinner. The turkey has the oven at 275°F from 2:00 to about 3:30, so the stuffing goes in once the turkey comes out, then the green bean casserole at 425°F.
 
 - **12:45 pm, prep:** crush 6 garlic cloves for the turkey. Set out the thyme.
 - **1:15 pm, turkey:** heat the oven to 275°F on convection, rack in the middle position. Trim the crown, pat it dry, and season it.
@@ -284,10 +283,11 @@ A timeline for a 5 pm dinner. The turkey has the oven at 275°F from 2:00 to abo
 - **3:30 pm, turkey:** take it out, move it to a cutting board, and tent it with foil to rest. Turn the oven up to 350°F.
 - **3:30 pm, gravy:** about 30 minutes, done around 4:00. Simmer the pot juices and vegetables until almost all the liquid has evaporated, 15 to 20 minutes. Stir in the flour and cook until browned, 2 to 5 minutes. Whisk in the turkey stock and simmer until thickened, about 2½ cups, 10 to 15 minutes. Keep it warm.
 - **3:45 pm, stuffing:** bake the dish from the fridge until crusty on top and hot through, 25 to 40 minutes. Starting cold, it may need the longer end.
-- **4:00 pm, green beans:** sprinkle the dish from T-1 generously with crispy fried shallots and bake it alongside the stuffing until the sauce bubbles at the edges, 30 to 40 minutes from cold. Let it set 5 minutes before serving.
 - **4:15 pm, potatoes:** drain the potatoes cut on T-1, cover with fresh water, bring to a boil, and boil until tender, about 15 minutes.
-- **4:30 pm, rolls:** once the stuffing is out, rewarm the rolls in the oven for a few minutes.
+- **4:25 pm, green beans:** once the stuffing is out, turn the oven up to 425°F. Toss the crumbs with the fried onions.
+- **4:35 pm, green beans:** bake the casserole for 10 minutes, then sprinkle on the topping and bake until golden and bubbling at the edges, about 15 minutes more.
 - **4:40 pm, mashes and gravy:** drain and mash the potatoes with the butter, milk, pepper, salt and sugar. Give the sweet potatoes a stir. Rewarm and strain the gravy.
-- **4:45 pm, to the table:** carve the turkey and put out the jellied cranberry sauce and the rolls.
-- **5:00 pm:** dinner.
+- **4:45 pm, to the table:** carve the turkey and put out the jellied cranberry sauce.
+- **4:50 pm, rolls:** rewarm them in the oven next to the green beans for the last few minutes.
+- **5:00 pm:** take out the green beans, put out the rolls, and serve dinner.
 - **Dessert:** if making the tiramisù, dust it with the crushed freeze-dried strawberries right before serving.
