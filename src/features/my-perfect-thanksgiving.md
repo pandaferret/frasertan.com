@@ -31,6 +31,10 @@ We usually have a big Thanksgiving with family, and we share the cooking duties 
 
 This covers the full menu. The cranberry dessert is either/or, so its ingredients are in a section of their own. Chicken broth is left off because the homemade turkey stock replaces it. Each item notes which recipes use it, and pantry staples are at the end to check, not buy.
 
+<div class="shopping-columns">
+
+<div class="shop-section">
+
 ### Produce
 
 - [ ] Granny Smith apples, 1½ lb, about 3 (apple pie), plus 3 Honeycrisp or Fuji apples, no peeling needed (stuffing)
@@ -48,10 +52,18 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 - [ ] Fresh parsley, 1 bunch (stuffing)
 - [ ] Lemon, 1 (apple pie)
 
+</div>
+
+<div class="shop-section">
+
 ### Meat
 
 - [ ] Whole turkey, 11 to 12 lb, to break down for the crown (turkey)
 - [ ] Bulk pork sausage, 1 lb, ideally Root Down Farms (stuffing)
+
+</div>
+
+<div class="shop-section">
 
 ### Dairy and eggs
 
@@ -59,6 +71,10 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 - [ ] Eggs, 3 (pumpkin pie 2, apple pie 1 white)
 - [ ] Heavy cream, about 1 cup (green bean casserole ¾ cup, sweet potatoes 2 tbsp)
 - [ ] Whole milk, about 1 cup (pumpkin rolls 1 cup, black pepper mash 2 tbsp)
+
+</div>
+
+<div class="shop-section">
 
 ### Bakery and baking aisle
 
@@ -70,11 +86,19 @@ This covers the full menu. The cranberry dessert is either/or, so its ingredient
 - [ ] Vegetable shortening, 12 tbsp (apple pie crust 8, pumpkin pie crust 4)
 - [ ] Vodka, 2 tbsp (pumpkin pie crust)
 
+</div>
+
+<div class="shop-section">
+
 ### Cans and cartons
 
 - [ ] Pure pumpkin, two 15 oz cans (pumpkin pie 1 can, pumpkin rolls 1 cup)
 - [ ] Evaporated milk, one 12 oz can (pumpkin pie)
 - [ ] Jellied cranberry sauce, 2 cans, such as Ocean Spray
+
+</div>
+
+<div class="shop-section">
 
 ### For the cranberry dessert (pick one)
 
@@ -100,6 +124,10 @@ Cranberry Tiramisù:
 - [ ] Lemon, 1 more
 - [ ] Granulated sugar, 2¼ cups more
 
+</div>
+
+<div class="shop-section">
+
 ### Pantry check
 
 - [ ] Cinnamon, nutmeg, allspice, ground cloves, ground ginger
@@ -108,6 +136,10 @@ Cranberry Tiramisù:
 - [ ] Bay leaves, 3
 - [ ] Olive oil, 2 tbsp, and vegetable oil, 5 tbsp
 - [ ] Vanilla extract, 1 tbsp, if making the tiramisù
+
+</div>
+
+</div>
 
 ## Cooking timeline
 
