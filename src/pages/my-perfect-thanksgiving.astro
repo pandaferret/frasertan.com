@@ -44,4 +44,18 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
   .thanksgiving :global(h3) {
     margin-top: 1.75rem;
   }
+  .thanksgiving :global(.menu-columns) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .thanksgiving :global(.menu-columns h3) {
+    margin-top: 0.5rem;
+  }
+  @media (max-width: 600px) {
+    .thanksgiving :global(.menu-columns) {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
 </style>

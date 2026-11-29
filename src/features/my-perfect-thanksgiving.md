@@ -2,6 +2,11 @@ We usually have a big Thanksgiving with family, and we share the cooking duties 
 
 ## The menu
 
+<div class="menu-columns">
+<div>
+
+### Mains and sides
+
 - [Turkey Breast en Cocotte](/recipes/turkey-breast-en-cocotte/)
 - [Sausage and Apple Stuffing](/recipes/sausage-and-apple-stuffing/)
 - [Mashed Sweet Potatoes](/recipes/mashed-sweet-potatoes/)
@@ -9,9 +14,18 @@ We usually have a big Thanksgiving with family, and we share the cooking duties 
 - [Quick Green Bean "Casserole"](/recipes/quick-green-bean-casserole/)
 - Jellied cranberry sauce, from the can
 - [Pumpkin Rolls](/recipes/pumpkin-rolls/)
+
+</div>
+<div>
+
+### Desserts
+
 - [Classic Pumpkin Pie](/recipes/classic-pumpkin-pie/), with [Foolproof Pie Dough](/recipes/foolproof-pie-dough/)
 - [Cranberry Tart](/recipes/cranberry-tart/) or [Cranberry Tiramisù](/recipes/cranberry-tiramisu/)
 - [Classic Apple Pie](/recipes/classic-apple-pie/) (optional)
+
+</div>
+</div>
 
 ## Shopping list
 
