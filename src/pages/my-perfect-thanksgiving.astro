@@ -23,6 +23,20 @@ import { Content } from "../features/my-perfect-thanksgiving.md";
   .thanksgiving :global(ul.contains-task-list) {
     list-style: none;
     padding-left: 0.25rem;
+    columns: 2;
+    column-gap: 2.5rem;
+  }
+  .thanksgiving :global(.task-list-item) {
+    break-inside: avoid;
+    margin-bottom: 0.25rem;
+    /* Wrapped lines line up with the text, not the checkbox. */
+    padding-left: 1.6rem;
+    text-indent: -1.6rem;
+  }
+  @media (max-width: 600px) {
+    .thanksgiving :global(ul.contains-task-list) {
+      columns: 1;
+    }
   }
   .thanksgiving :global(.task-list-item input) {
     margin-right: 0.5rem;
