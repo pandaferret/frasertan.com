@@ -315,9 +315,9 @@ A timeline for the day before. Mise en place and all the baking happen today, an
 - **1:30 pm, stuffing:** heat the oven to 400°F. Cut 1 lb sourdough into ½ inch cubes and toast them until golden, 10 to 15 minutes, stirring once. Cool and store them airtight. Prep 2 cups chopped onions and 1 cup finely chopped celery in one container, and measure the dried herbs and spices into another.
 - **2:30 pm, cranberry tiramisù (if making):** make the custard and whip the cream, make the ladyfinger soak, layer it all with the cranberry filling, and refrigerate. It needs at least 6 hours.
 - **2:30 pm, cranberry tart (if making instead):** roast and skin the hazelnuts at 325°F, make the crust, press it into the tart pan, and freeze it for 30 minutes. Bake the shell at 350°F for about 15 minutes and let it cool. Make the cranberry curd, cool it, fill the shell, and bake at 350°F for 10 minutes to set. Cool it on a rack and keep it at room temperature.
-- **4:00 pm, potatoes:** cut them into 1 inch chunks, cover with cold water, and refrigerate. Measure the black pepper, salt and sugar into a small container.
-- **4:15 pm, sweet potatoes:** prep 4 tbsp butter cut into 4 pieces, 2 tbsp cream, the salt and sugar in one container in the fridge. Peel the sweet potatoes, quarter them lengthwise, and slice ¼ inch thick. Store them dry, not in water.
-- **9:00 pm, turkey stock:** put the wings and frame in the Instant Pot with 2 onions, halved, and 2 carrots and 2 ribs celery, cut into 2 to 3 inch pieces. Cover with water up to the max line and slow cook for 12 hours, overnight.
+- **Evening, potatoes:** cut them into 1 inch chunks, cover with cold water, and refrigerate. Measure the black pepper, salt and sugar into a small container.
+- **Evening, sweet potatoes:** prep 4 tbsp butter cut into 4 pieces, 2 tbsp cream, the salt and sugar in one container in the fridge. Peel the sweet potatoes, quarter them lengthwise, and slice ¼ inch thick. Store them dry, not in water.
+- **Evening, turkey stock:** put the wings and frame in the Instant Pot with 2 onions, halved, and 2 carrots and 2 ribs celery, cut into 2 to 3 inch pieces. Cover with water up to the max line and slow cook overnight, at least 12 hours. Longer is fine.
 
 ### Day 0
 
