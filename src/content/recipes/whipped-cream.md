@@ -43,3 +43,4 @@ Optional flavorings:
 ## Notes
 
 - To stabilize whipped cream, mix in 2 tablespoons of whole milk Greek yogurt per cup of cream before whipping. (Cook's Illustrated)
+- For tangy whipped cream, add ¼ cup of sour cream to the heavy cream before whipping. (America's Test Kitchen)
