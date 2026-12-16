@@ -28,7 +28,7 @@ dietary:
 
 ## Directions
 
-1. Preheat oven to 350°. PAM spray a 9" loaf pan (or three mini-loaf pans. One for you, two for friends!)
+1. Preheat oven to 350°. PAM spray a 9" loaf pan (or four mini-loaf pans. One for you, three for friends!)
 2. Using a stand mixer, beat together butter and sugar on high until light and fluffy, about 5 minutes. Add eggs one at a time, mixing in on low speed JUST until incorporated.
 3. In a separate bowl, mix together flour, baking soda and salt. Mix flour mixture into butter mixture on low speed.
 4. Mix in mashed bananas and sour cream. Mix in any optional ingredients.
