@@ -54,3 +54,4 @@ cover: "/images/recipes/gramercy-tavern-gingerbread-cake.jpg"
 
 - Deb says "This gingerbread is better if made a day ahead. It will keep 3 days, covered, at room temperature. I am sure it will keep well-wrapped in the freezer even longer."
 - 652 g sugar total: 28 g per slice, 24 slices total
+- For mini muffin tins, bake for 25 minutes unobstructed.
