@@ -43,11 +43,11 @@ cover: "/images/recipes/gramercy-tavern-gingerbread-cake.jpg"
 1. Bring stout and molasses to a boil in a large saucepan and remove from heat. Whisk in baking soda, then cool to room temperature.
 2. Use the largest high sided pan you have. The mixture will boil up quickly, and it will also foam up when you add the baking soda.
 3. Preheat oven to 350°F. Generously butter bundt pan and dust with flour, knocking out excess.
-4. She is not kidding about this. I used a nonstick pan with a butter/flour spray and still lost a chunk of cake. I will be more generous next time.
-5. Sift together flour, baking powder, and spices in a large bowl. In the bowl of a stand mixer, whisk together eggs and sugars. Whisk the oil into the egg/sugar mixture, then whisk in the molasses mixture. Add the wet ingredients to flour mixture and whisk until just combined.
-6. If you are using a stand mixer, empty out the bowl, add in the flour mixture, then reassemble the mixer. If you try to add the dry ingredients to the wet, it's more likely to come out lumpy.
-7. Pour batter into bundt pan and rap pan sharply on counter to eliminate air bubbles. Bake in middle of oven until a tester comes out with just a few moist crumbs adhering, about 50 minutes. Cool cake in pan on a rack 5 minutes. Turn out onto rack and cool completely.
-8. Serve cake, dusted with confectioners sugar, with unsweetened whipped cream.
+   - She is not kidding about this. I used a nonstick pan with a butter/flour spray and still lost a chunk of cake. I will be more generous next time.
+4. Sift together flour, baking powder, and spices in a large bowl. In the bowl of a stand mixer, whisk together eggs and sugars. Whisk the oil into the egg/sugar mixture, then whisk in the molasses mixture. Add the wet ingredients to flour mixture and whisk until just combined.
+5. If you are using a stand mixer, empty out the bowl, add in the flour mixture, then reassemble the mixer. If you try to add the dry ingredients to the wet, it's more likely to come out lumpy.
+6. Pour batter into bundt pan and rap pan sharply on counter to eliminate air bubbles. Bake in middle of oven until a tester comes out with just a few moist crumbs adhering, about 50 minutes. Cool cake in pan on a rack 5 minutes. Turn out onto rack and cool completely.
+7. Serve cake, dusted with confectioners sugar, with unsweetened whipped cream.
 
 ## Notes
 
