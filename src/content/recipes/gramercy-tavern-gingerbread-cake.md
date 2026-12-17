@@ -33,8 +33,8 @@ cover: "/images/recipes/gramercy-tavern-gingerbread-cake.jpg"
 - 1/4 teaspoon freshly grated nutmeg
 - Pinch of ground cardamom
 - 3 large eggs
-- 1 cup packed dark brown sugar
-- 1 cup granulated sugar
+- 1 cup (200 g) packed dark brown sugar
+- 1 cup (200 g) granulated sugar
 - 3/4 cup vegetable oil
 - Confectioners sugar for dusting
 
