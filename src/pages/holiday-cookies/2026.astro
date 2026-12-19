@@ -10,7 +10,7 @@ interface Cookie {
   // Path under public/, e.g. "/images/holiday-cookies/2026/molasses.jpg".
   // Leave out until the photo is ready; a placeholder shows instead.
   photo?: string;
-  // Link to the recipe on this site, if there is one.
+  // Link to the recipe: on this site, or elsewhere if it isn't here yet.
   recipe?: string;
   // Short diet or allergen notes, e.g. "Gluten free", "Contains nuts".
   notes?: string[];
@@ -42,6 +42,7 @@ const cookies: Cookie[] = [
     description:
       "Buttery shortbread bars with a hint of almond, inspired by Ted's biscuits for the boss.",
     recipe: "/recipes/ted-lasso-biscuits/",
+    photo: "/images/holiday-cookies/2026/ted-lasso-shortbread.jpg",
     notes: ["Egg free"],
   },
   {
@@ -61,6 +62,7 @@ const cookies: Cookie[] = [
     description:
       "Chewy brown butter cookies loaded with chopped saltine toffee and pools of melted chocolate.",
     photo: "/images/holiday-cookies/2026/christmas-crack-cookies.jpg",
+    recipe: "https://whatmollymade.com/toffee-cookies/",
   },
   {
     name: "Chocolate Financiers",
