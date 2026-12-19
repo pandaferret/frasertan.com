@@ -11,9 +11,12 @@ interface Props {
   image?: string;
   breadcrumbs?: Crumb[];
   hideHeader?: boolean;
+  // Keeps search engines from listing the page, for pages shared by link only.
+  noindex?: boolean;
 }
 
-const { title, description, image, breadcrumbs, hideHeader } = Astro.props;
+const { title, description, image, breadcrumbs, hideHeader, noindex } =
+  Astro.props;
 const pageTitle =
   title === "Home"
     ? "Fraser Elisabeth Tan, PhD"
@@ -31,6 +34,7 @@ const previewImage = new URL(image ?? "/apple-touch-icon.png", Astro.site).href;
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
     <meta property="og:site_name" content="Fraser Elisabeth Tan" />
     <meta property="og:type" content="website" />
