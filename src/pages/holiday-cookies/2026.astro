@@ -35,12 +35,14 @@ const cookies: Cookie[] = [
     description:
       "Tender, buttery shortbread studded with tart dried cranberries.",
     recipe: "/recipes/cranberry-shortbread-stars/",
+    notes: ["Egg free"],
   },
   {
     name: "Ted Lasso Shortbread",
     description:
       "Buttery shortbread bars with a hint of almond, inspired by Ted's biscuits for the boss.",
     recipe: "/recipes/ted-lasso-biscuits/",
+    notes: ["Egg free"],
   },
   {
     name: "Neapolitan Cookies",
@@ -51,6 +53,7 @@ const cookies: Cookie[] = [
     description:
       "Saltines baked under a layer of brown sugar caramel, topped with chocolate and sea salt. Dangerously snackable.",
     recipe: "/recipes/chocolate-caramel-crackers/",
+    notes: ["Egg free"],
   },
   {
     name: "Christmas Crack Cookies",
@@ -68,6 +71,7 @@ const cookies: Cookie[] = [
     description:
       "Bite-size versions of my favorite gingerbread cake: dark, moist and boldly spiced.",
     recipe: "/recipes/gramercy-tavern-gingerbread-cake/",
+    notes: ["Dairy free"],
   },
   {
     name: "Chocolate Sugar Cookies with Cardamom",
@@ -85,6 +89,7 @@ const cookies: Cookie[] = [
     description:
       "Classic treats made with nutty browned butter, toasty marshmallows and a pinch of salt.",
     recipe: "/recipes/caramelized-brown-butter-rice-krispies-treats/",
+    notes: ["Egg free"],
   },
   {
     name: "Midnight Peppermint Brownies",
@@ -155,9 +160,9 @@ const cookies: Cookie[] = [
 <style>
   @import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
 
+  /* Wider than the site's usual 960px column, so more cookies fit per row. */
   .cookies {
-    max-width: 760px;
-    margin: 0 auto;
+    margin-inline: calc(50% - min(600px, 50vw - 1rem));
   }
   .cookies h1 {
     font-family: "Pacifico", cursive;
@@ -168,14 +173,15 @@ const cookies: Cookie[] = [
   .intro {
     font-size: 1.05rem;
     margin-top: 0;
+    max-width: 760px;
   }
   .cookie-list {
     list-style: none;
     padding: 0;
     margin: 2rem 0;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2.5rem 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 2rem 1.5rem;
   }
   .cookie img,
   .photo-placeholder {
@@ -195,11 +201,13 @@ const cookies: Cookie[] = [
     font-size: 0.9rem;
   }
   .cookie h2 {
-    font-size: 1.25rem;
-    margin: 1rem 0 0.35rem;
+    font-size: 1.05rem;
+    margin: 0.75rem 0 0.25rem;
   }
   .cookie p {
-    margin: 0 0 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0 0 0.4rem;
   }
   .notes {
     list-style: none;
@@ -220,7 +228,7 @@ const cookies: Cookie[] = [
     color: var(--color-accent);
   }
   .recipe-link {
-    font-size: 0.9rem;
+    font-size: 0.85rem;
   }
   .sign-off {
     text-align: center;
@@ -230,7 +238,14 @@ const cookies: Cookie[] = [
   }
   @media (max-width: 600px) {
     .cookie-list {
-      grid-template-columns: 1fr;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem 1rem;
+    }
+    .photo-placeholder {
+      font-size: 0.75rem;
+    }
+    .cookies h1 {
+      font-size: 2rem;
     }
   }
 </style>
