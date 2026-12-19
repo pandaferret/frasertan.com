@@ -160,9 +160,9 @@ const cookies: Cookie[] = [
 <style>
   @import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
 
-  /* Wider than the site's usual 960px column, so more cookies fit per row. */
+  /* A little wider than the site's usual 960px column: four cookies per row. */
   .cookies {
-    margin-inline: calc(50% - min(600px, 50vw - 1rem));
+    margin-inline: calc(50% - min(520px, 50vw - 1rem));
   }
   .cookies h1 {
     font-family: "Pacifico", cursive;
@@ -180,7 +180,7 @@ const cookies: Cookie[] = [
     padding: 0;
     margin: 2rem 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 2rem 1.5rem;
   }
   .cookie img,
@@ -235,6 +235,11 @@ const cookies: Cookie[] = [
     font-style: italic;
     border-top: 1px solid var(--color-border);
     padding-top: 1.5rem;
+  }
+  @media (max-width: 900px) {
+    .cookie-list {
+      grid-template-columns: repeat(3, 1fr);
+    }
   }
   @media (max-width: 600px) {
     .cookie-list {
