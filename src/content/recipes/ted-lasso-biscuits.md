@@ -38,3 +38,7 @@ cover: "/images/recipes/ted-lasso-biscuits.jpg"
 3. Press the dough into the prepared pan, using your hands to spread the dough into an even layer.
 4. Sprinkle the top generously with coarse sugar.
 5. Bake at 350°F for 35 to 40 minutes or until just light golden brown. Take out of the oven and allow the bars to cool completely before slicing into your desired size! Enjoy!
+
+## Notes
+
+- To bake in the toaster oven, use the Bake setting and the lowest rack setting. Bake for 30 minutes.
