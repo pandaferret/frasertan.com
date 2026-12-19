@@ -3,15 +3,149 @@
 // data-pagefind-body so site search skips it, and noindex keeps it out of
 // search engines.
 import BaseLayout from "../../layouts/BaseLayout.astro";
+
+interface Cookie {
+  name: string;
+  description: string;
+  // Path under public/, e.g. "/images/holiday-cookies/2026/molasses.jpg".
+  // Leave out until the photo is ready; a placeholder shows instead.
+  photo?: string;
+  // Link to the recipe on this site, if there is one.
+  recipe?: string;
+}
+
+// Descriptions are drafts for Fraser to rewrite.
+const cookies: Cookie[] = [
+  {
+    name: "Jacques Torres Chocolate Chip Cookies with Sea Salt",
+    description:
+      "My favorite chocolate chip cookie: the dough rests for 36 hours, and each one gets a sprinkle of flaky sea salt.",
+    recipe: "/recipes/jacques-torres-chocolate-chip-cookies/",
+  },
+  {
+    name: "Molasses Spice Cookies",
+    description:
+      "Soft and chewy, deeply spiced, and rolled in sugar for a crackly top.",
+    recipe: "/recipes/molasses-spice-cookies/",
+  },
+  {
+    name: "Ted Lasso Shortbread",
+    description:
+      "Buttery little shortbread squares with a hint of almond, inspired by Ted's biscuits for the boss.",
+    recipe: "/recipes/ted-lasso-biscuits/",
+  },
+  {
+    name: "Neapolitan Cookies",
+    description: "Chocolate, vanilla and strawberry, all in one cookie.",
+  },
+  {
+    name: "Saltine Crack",
+    description:
+      "Saltines baked under a layer of brown sugar caramel, topped with chocolate and sea salt. Dangerously snackable.",
+    recipe: "/recipes/chocolate-caramel-crackers/",
+  },
+  {
+    name: "Christmas Crack Cookies",
+    description: "Description to come.",
+  },
+];
 ---
 
 <BaseLayout
-  title="Holiday Cookies 2026"
-  description="This year's holiday cookies."
+  title="Christmas Cookies 2026"
+  description="This year's Christmas cookies."
   noindex
 >
-  <article>
-    <h1>Holiday Cookies 2026</h1>
-    <p>Coming soon.</p>
+  <article class="cookies">
+    <h1>Christmas Cookies</h1>
+    <p class="intro">
+      If you're reading this, a box of cookies just found its way to you. Here's
+      what's inside. Happy holidays!
+    </p>
+
+    <ul class="cookie-list">
+      {
+        cookies.map((cookie) => (
+          <li class="cookie">
+            {cookie.photo ? (
+              <img src={cookie.photo} alt={cookie.name} loading="lazy" />
+            ) : (
+              <div class="photo-placeholder" aria-hidden="true">
+                Photo coming soon
+              </div>
+            )}
+            <h2>{cookie.name}</h2>
+            <p>{cookie.description}</p>
+            {cookie.recipe && (
+              <a class="recipe-link" href={cookie.recipe}>
+                Get the recipe
+              </a>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+
+    <p class="sign-off">Baked with love, December 2026.</p>
   </article>
 </BaseLayout>
+
+<style>
+  .cookies {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .cookies h1 {
+    margin-bottom: 0.5rem;
+  }
+  .intro {
+    font-size: 1.05rem;
+    margin-top: 0;
+  }
+  .cookie-list {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem 2rem;
+  }
+  .cookie img,
+  .photo-placeholder {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  .photo-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-bg-alt);
+    border: 1px dashed var(--color-border);
+    color: #999;
+    font-size: 0.9rem;
+  }
+  .cookie h2 {
+    font-size: 1.25rem;
+    margin: 1rem 0 0.35rem;
+  }
+  .cookie p {
+    margin: 0 0 0.5rem;
+  }
+  .recipe-link {
+    font-size: 0.9rem;
+  }
+  .sign-off {
+    text-align: center;
+    font-style: italic;
+    border-top: 1px solid var(--color-border);
+    padding-top: 1.5rem;
+  }
+  @media (max-width: 600px) {
+    .cookie-list {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
