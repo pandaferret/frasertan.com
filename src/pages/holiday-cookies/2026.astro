@@ -12,6 +12,8 @@ interface Cookie {
   photo?: string;
   // Link to the recipe on this site, if there is one.
   recipe?: string;
+  // Short diet or allergen notes, e.g. "Gluten free", "Contains nuts".
+  notes?: string[];
 }
 
 // Descriptions are drafts for Fraser to rewrite.
@@ -48,6 +50,19 @@ const cookies: Cookie[] = [
     name: "Christmas Crack Cookies",
     description: "Description to come.",
   },
+  {
+    name: "Chocolate Financiers",
+    description:
+      "Rich little chocolate-almond cakes with crisp edges and a tender middle.",
+    recipe: "/recipes/chocolate-financiers/",
+    notes: ["Gluten free", "Contains nuts"],
+  },
+  {
+    name: "Gramercy Tavern Gingerbread Minis",
+    description:
+      "Bite-size versions of my favorite gingerbread cake: dark, moist and boldly spiced.",
+    recipe: "/recipes/gramercy-tavern-gingerbread-cake/",
+  },
 ];
 ---
 
@@ -75,6 +90,13 @@ const cookies: Cookie[] = [
               </div>
             )}
             <h2>{cookie.name}</h2>
+            {cookie.notes && (
+              <ul class="notes">
+                {cookie.notes.map((note) => (
+                  <li>{note}</li>
+                ))}
+              </ul>
+            )}
             <p>{cookie.description}</p>
             {cookie.recipe && (
               <a class="recipe-link" href={cookie.recipe}>
@@ -133,6 +155,24 @@ const cookies: Cookie[] = [
   }
   .cookie p {
     margin: 0 0 0.5rem;
+  }
+  .notes {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .notes li {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    background: #eef4f8;
+    color: var(--color-accent);
   }
   .recipe-link {
     font-size: 0.9rem;
