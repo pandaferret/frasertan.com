@@ -38,3 +38,7 @@ cover: "/images/recipes/dark-cocoa-brownies.jpg"
 4. Stir in the vanilla with a wooden spoon. Add the eggs one at a time, stirring vigorously after each one. When the batter looks thick, shiny, and well blended, add the flour and stir until you cannot see it any longer, then beat vigorously for 40 strokes with the wooden spoon or a rubber spatula. Stir in any mix-ins, if using. Spread evenly in the lined pan.
 5. Bake until a toothpick plunged into the center emerges slightly moist with batter, 20 to 25 minutes is Medrich's suggestion but it took Deb at least 10 minutes longer to get them set. Let cool completely on a rack. (Throw them in the fridge or freezer for a while; it's the only way to get them to cut with clean lines.)
 6. Lift up the ends of the parchment or foil liner, and transfer the brownies to a cutting board. Cut into 16 or 25 squares.
+
+## Notes
+
+- For peppermint brownies, stir peppermint bits into the batter at the end of step 4. This is how we make the Midnight Peppermint Brownies on our holiday cookie list.
