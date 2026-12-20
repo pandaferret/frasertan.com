@@ -12,6 +12,8 @@ interface Cookie {
   photo?: string;
   // Link to the recipe: on this site, or elsewhere if it isn't here yet.
   recipe?: string;
+  // Where the recipe comes from, shown small when there's no link to give.
+  source?: string;
   // Short diet or allergen notes, e.g. "Gluten free", "Contains nuts".
   notes?: string[];
 }
@@ -100,6 +102,7 @@ const cookies: Cookie[] = [
     photo: "/images/holiday-cookies/2026/espresso-caramel-blondies.jpg",
     description:
       "Chewy brown sugar blondies with a hit of espresso and ribbons of caramel.",
+    source: "100 Cookies - Sarah Kieffer",
   },
   {
     name: "Salted Brown Butter Rice Krispie Treats",
@@ -170,6 +173,7 @@ const cookies: Cookie[] = [
                 Get the recipe
               </a>
             )}
+            {cookie.source && <p class="source">{cookie.source}</p>}
           </li>
         ))
       }
@@ -258,6 +262,10 @@ const cookies: Cookie[] = [
   }
   .recipe-link {
     font-size: 0.85rem;
+  }
+  .cookie .source {
+    font-size: 0.8rem;
+    color: #888;
   }
   .sign-off {
     text-align: center;
