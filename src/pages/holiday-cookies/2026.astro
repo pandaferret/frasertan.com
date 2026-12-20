@@ -199,9 +199,16 @@ const cookies: Cookie[] = [
     list-style: none;
     padding: 0;
     margin: 2rem 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem 1.5rem;
+    /* Flex rather than grid so a short last row sits centered. */
+    --cols: 4;
+    --col-gap: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem var(--col-gap);
+  }
+  .cookie {
+    width: calc((100% - (var(--cols) - 1) * var(--col-gap)) / var(--cols));
   }
   .cookie img,
   .photo-placeholder {
@@ -258,13 +265,14 @@ const cookies: Cookie[] = [
   }
   @media (max-width: 900px) {
     .cookie-list {
-      grid-template-columns: repeat(3, 1fr);
+      --cols: 3;
     }
   }
   @media (max-width: 600px) {
     .cookie-list {
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem 1rem;
+      --cols: 2;
+      --col-gap: 1rem;
+      row-gap: 1.5rem;
     }
     .photo-placeholder {
       font-size: 0.75rem;
