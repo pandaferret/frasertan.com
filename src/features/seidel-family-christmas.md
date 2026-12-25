@@ -141,6 +141,7 @@ Sour cream dill sauce (1½x):
 ## Cooking notes
 
 - We roast the ham in the toaster oven to avoid collisions for oven space.
+- We add various green side dishes each year, so take your pick!
 
 </section>
 
