@@ -201,7 +201,7 @@ We double the casserole for Christmas morning. Amounts below are doubled.
 - [ ] Eggs, 8
 - [ ] Onion, for ½ cup finely diced
 - [ ] Red bell pepper, for 1 cup finely diced
-- [ ] Shredded cheese, enough to cover both
+- [ ] Shredded cheese, enough to cover
 
 </div>
 
