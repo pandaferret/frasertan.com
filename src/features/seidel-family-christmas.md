@@ -22,7 +22,7 @@ _Intro to come._
 - **Swedish Meatballs:** use gluten-free bread crumbs in the meatballs, and swap the 2 tbsp flour in the sauce for 2¼ tbsp potato starch or a GF thickener. Check that the beef broth and Worcestershire sauce are labeled gluten-free.
 - **Root Down Ham:** gluten-free as written.
 - **Peggy's Strawberry Romaine Salad:** gluten-free as written.
-- **Cardamom Bread:** _to come._
+- **Cardamom Bread:** not gluten-free; we don't make a GF version.
 - **Patatas Curve:** _to come._
 - **Rice Pudding:** gluten-free as written.
 - **Ambrosia:** gluten-free as written.
