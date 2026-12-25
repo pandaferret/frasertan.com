@@ -41,12 +41,12 @@ _To come._
 
 ## Menu
 
-- Fresh OK Mimosas
+- Fresh OJ Mimosas
 - Breakfast Casserole
 
 ## Gluten-free swaps
 
-- **Fresh OK Mimosas:** _to come._
+- **Fresh OJ Mimosas:** _to come._
 - **Breakfast Casserole:** _to come._
 
 ## Shopping list
