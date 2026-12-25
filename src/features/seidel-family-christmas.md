@@ -29,8 +29,6 @@ _Intro to come._
 
 ## Shopping list
 
-This covers the five Christmas Eve dishes that have recipes on the site, one list per recipe. Patatas Curve and Rice Pudding will be added once their ingredients are in. The meatball items are the gluten-free versions. Cardamom Bread is the regular recipe for now.
-
 <div class="shopping-columns">
 
 <div class="shop-section">
