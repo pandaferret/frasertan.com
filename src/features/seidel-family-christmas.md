@@ -209,6 +209,6 @@ We double the casserole for Christmas morning. Amounts below are doubled.
 
 ## Cooking notes
 
-_To come._
+- Prep the casseroles after dinner on Christmas Eve, then bake them in the morning.
 
 </section>
