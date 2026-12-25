@@ -13,7 +13,7 @@ _Intro to come._
 - Patatas Curve
 - [Root Down Ham](/recipes/root-down-ham/)
 - Rice Pudding
-- Ambrosia
+- [Ambrosia](/recipes/ambrosia/)
 - [Peggy's Strawberry Romaine Salad](/recipes/strawberry-romaine-salad/)
 - [Cardamom Bread](/recipes/cardamom-bread/)
 
@@ -25,11 +25,11 @@ _Intro to come._
 - **Cardamom Bread:** _to come._
 - **Patatas Curve:** _to come._
 - **Rice Pudding:** _to come._
-- **Ambrosia:** _to come._
+- **Ambrosia:** gluten-free as written.
 
 ## Shopping list
 
-This covers the four Christmas Eve dishes that have recipes on the site, one list per recipe. Patatas Curve, Rice Pudding and Ambrosia will be added once their ingredients are in. The meatball items are the gluten-free versions. Cardamom Bread is the regular recipe for now.
+This covers the five Christmas Eve dishes that have recipes on the site, one list per recipe. Patatas Curve and Rice Pudding will be added once their ingredients are in. The meatball items are the gluten-free versions. Cardamom Bread is the regular recipe for now.
 
 <div class="shopping-columns">
 
@@ -86,6 +86,21 @@ Sour cream dill sauce:
 - [ ] Red wine vinegar, ½ cup
 - [ ] Garlic, 2 cloves
 - [ ] Salt, paprika and ground white pepper
+
+</div>
+
+<div class="shop-section">
+
+### Ambrosia
+
+- [ ] Fruit cocktail, 1 large can
+- [ ] Pineapple tidbits, 1 small can (or chunks cut to size)
+- [ ] Green grapes, 1 cup
+- [ ] Bananas, 2, on the greener side
+- [ ] Granny Smith apple, 1 small to medium
+- [ ] Miniature marshmallows, 1½ cups
+- [ ] Cool Whip, 1 cup (lite is OK)
+- [ ] Plain yogurt, 1 cup
 
 </div>
 
