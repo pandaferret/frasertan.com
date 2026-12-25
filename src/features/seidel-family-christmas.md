@@ -46,7 +46,7 @@ _To come._
 
 ## Gluten-free swaps
 
-- **Fresh OJ Mimosas:** _to come._
+- **Fresh OJ Mimosas:** already gluten-free.
 - **Breakfast Casserole:** _to come._
 
 ## Shopping list
