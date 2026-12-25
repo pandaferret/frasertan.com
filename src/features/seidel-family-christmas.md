@@ -10,7 +10,7 @@ _Intro to come._
 ## Menu
 
 - [Swedish Meatballs](/recipes/swedish-meatballs/)
-- Patatas Kurv
+- [Potatiskorv (Swedish Potato Sausage)](/recipes/potatiskorv-swedish-potato-sausage/)
 - [Root Down Ham](/recipes/root-down-ham/)
 - [Rice Pudding](/recipes/rice-pudding/)
 - [Ambrosia](/recipes/ambrosia/)
@@ -23,7 +23,7 @@ _Intro to come._
 - **Root Down Ham:** gluten-free as written.
 - **Peggy's Strawberry Romaine Salad:** gluten-free as written.
 - **Cardamom Bread:** not gluten-free; we don't make a GF version.
-- **Patatas Kurv:** _to come._
+- **Potatiskorv (Swedish Potato Sausage):** check the package label, since store-bought potato sausage can contain fillers.
 - **Rice Pudding:** gluten-free as written.
 - **Ambrosia:** gluten-free as written.
 
@@ -59,6 +59,14 @@ Sour cream dill sauce (1½x):
 - [ ] Beef broth, 2¼ cups, labeled gluten-free
 - [ ] Sour cream, ¾ cup
 - [ ] Salt, dried dillweed and ground nutmeg
+
+</div>
+
+<div class="shop-section">
+
+### Potatiskorv (Swedish Potato Sausage)
+
+- [ ] Swedish potato sausage (potatiskorv), 2 to 3 lb, labeled gluten-free
 
 </div>
 
