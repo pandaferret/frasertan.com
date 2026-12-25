@@ -4,9 +4,7 @@ description: "Another Christmas staple - with lots of almond extract!"
 cook: "1 1/2 hr"
 added: 2026-12-24
 categories:
-  - Desserts
-subcategories:
-  - Sweets and Sundries
+  - Side Dishes
 tags:
   - Seasonal Treats
   - Christmas
