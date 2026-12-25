@@ -27,9 +27,10 @@ tags:
 
 ## Directions
 
-1. Blend the cream cheese, sour cream, eggs, onion and spinach together.
-2. Layer the hash browns, cheese, then ham in a 9 x 13 pan. Spread the spinach mixture on top, then sprinkle the red pepper over that.
-3. Bake 45 minutes covered with foil. Remove the foil, then bake 10 minutes more. Let stand 10 minutes.
+1. Preheat oven to 350°.
+2. Blend the cream cheese, sour cream, eggs, onion and spinach together.
+3. Layer the hash browns, cheese, then ham in a 9 x 13 pan. Spread the spinach mixture on top, then sprinkle the red pepper over that.
+4. Bake 45 minutes covered with foil. Remove the foil, then bake 10 minutes more. Let stand 10 minutes.
 
 ## Notes
 
