@@ -149,6 +149,7 @@ Sour cream dill sauce (1½x):
 ## Cooking notes
 
 - We roast the ham in the toaster oven to avoid collisions for oven space.
+- You can bake the meatballs in batches at the same time as the rice pudding. At the rice pudding's 350°F, each batch of meatballs takes about 27 minutes instead of 22.
 - We add various green side dishes each year, so take your pick!
 
 </section>
