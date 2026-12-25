@@ -176,16 +176,34 @@ Timeline:
 ## Menu
 
 - Fresh OJ Mimosas
-- Breakfast Casserole
+- [Spinach Hashbrown Brunch Casserole](/recipes/spinach-hashbrown-brunch-casserole/)
 
 ## Gluten-free swaps
 
 - **Fresh OJ Mimosas:** already gluten-free.
-- **Breakfast Casserole:** _to come._
+- **Spinach Hashbrown Brunch Casserole:** use hash browns labeled gluten-free.
 
 ## Shopping list
 
-_To come._
+<div class="shopping-columns">
+
+<div class="shop-section">
+
+### Spinach Hashbrown Brunch Casserole
+
+- [ ] Frozen hash browns, 1½ lb, labeled gluten-free
+- [ ] Cubed ham, 3 cups
+- [ ] Frozen chopped spinach, two 10 oz packages
+- [ ] Sour cream, 1 cup
+- [ ] Cream cheese, 3 oz
+- [ ] Eggs, 4
+- [ ] Onion, for ¼ cup finely diced
+- [ ] Red bell pepper, for ½ cup finely diced
+- [ ] Shredded cheese, enough to cover
+
+</div>
+
+</div>
 
 ## Cooking notes
 
