@@ -39,4 +39,4 @@ dietary:
 ## Notes
 
 - You can assemble the casserole the day before, refrigerate overnight and bake in the morning.
-- To make it gluten-free, make sure the hash browns are gluten-free.
+- To make this gluten-free, make sure the hash browns are gluten-free.
