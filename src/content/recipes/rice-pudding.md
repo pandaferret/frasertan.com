@@ -16,7 +16,7 @@ dietary:
 ## Ingredients
 
 - 1 cup uncooked rice, cooked
-- 5 eggs
+- 5 eggs, at room temperature
 - 4 cups whole milk, at room temperature
 - 3/4 cup sugar
 - 1 tsp salt
