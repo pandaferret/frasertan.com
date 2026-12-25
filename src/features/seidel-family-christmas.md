@@ -130,7 +130,7 @@ Sour cream dill sauce (1½x):
 - [ ] Unsalted butter, ¼ cup
 - [ ] Vegetable shortening, ¼ cup
 - [ ] Eggs, 3 (2 for the dough, 1 for the egg wash)
-- [ ] Whole cardamom pods, for 2 heaping tsp freshly ground
+- [ ] Cardamom seeds, for 2 heaping tsp freshly ground
 - [ ] Swedish pearl sugar
 - [ ] Salt
 
