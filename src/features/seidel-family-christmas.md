@@ -10,7 +10,7 @@ _Intro to come._
 ## Menu
 
 - [Swedish Meatballs](/recipes/swedish-meatballs/)
-- Patatas Curve
+- Patatas Kurv
 - [Root Down Ham](/recipes/root-down-ham/)
 - [Rice Pudding](/recipes/rice-pudding/)
 - [Ambrosia](/recipes/ambrosia/)
@@ -23,7 +23,7 @@ _Intro to come._
 - **Root Down Ham:** gluten-free as written.
 - **Peggy's Strawberry Romaine Salad:** gluten-free as written.
 - **Cardamom Bread:** not gluten-free; we don't make a GF version.
-- **Patatas Curve:** _to come._
+- **Patatas Kurv:** _to come._
 - **Rice Pudding:** gluten-free as written.
 - **Ambrosia:** gluten-free as written.
 
