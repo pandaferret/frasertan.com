@@ -126,7 +126,7 @@ Sour cream dill sauce (1½x):
 - [ ] Bread flour, 7 to 7½ cups
 - [ ] Milk, 2 cups
 - [ ] Granulated sugar, ¾ cup
-- [ ] Active dry yeast, 1 large tbsp: 2 envelopes
+- [ ] Yeast, 1 large tbsp (about 1⅓ envelopes)
 - [ ] Unsalted butter, ¼ cup
 - [ ] Vegetable shortening, ¼ cup
 - [ ] Eggs, 3 (2 for the dough, 1 for the egg wash)
