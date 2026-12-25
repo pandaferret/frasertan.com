@@ -1,0 +1,149 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Content } from "../features/seidel-family-christmas.md";
+---
+
+<BaseLayout
+  title="The Seidel Family Christmas Meals"
+  description="The Seidel family Christmas menus, shopping list and cooking plan."
+  breadcrumbs={[
+    { label: "Home", href: "/" },
+    { label: "Recipes", href: "/recipes/" },
+    { label: "Christmas", href: "/tags/seasonal-treats/#sub-christmas" },
+    { label: "The Seidel Family Christmas Meals" },
+  ]}
+>
+  <article class="christmas-meals">
+    <h1>The Seidel Family Christmas Meals</h1>
+    <Content />
+  </article>
+</BaseLayout>
+
+<style>
+  .christmas-meals :global(ul.contains-task-list) {
+    list-style: none;
+    padding-left: 0.25rem;
+  }
+  .christmas-meals :global(.task-list-item) {
+    break-inside: avoid;
+    margin-bottom: 0.25rem;
+    /* Wrapped lines line up with the text, not the checkbox. */
+    padding-left: 1.6rem;
+    text-indent: -1.6rem;
+  }
+  /* Two columns of shopping lists; each list stays whole in one column. */
+  .christmas-meals :global(.shopping-columns) {
+    columns: 2;
+    column-gap: 2.5rem;
+  }
+  .christmas-meals :global(.shop-section) {
+    break-inside: avoid;
+    padding-top: 1.25rem;
+  }
+  .christmas-meals :global(.shop-section > :first-child) {
+    margin-top: 0;
+  }
+  @media (max-width: 600px) {
+    .christmas-meals :global(.shopping-columns) {
+      columns: 1;
+    }
+  }
+  .christmas-meals :global(.task-list-item input) {
+    margin-right: 0.5rem;
+    cursor: pointer;
+  }
+  .christmas-meals :global(.task-list-item:has(input:checked)) {
+    color: #999;
+    text-decoration: line-through;
+  }
+  .christmas-meals :global(h3) {
+    margin-top: 1.75rem;
+  }
+  .christmas-meals :global(.menu-columns) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .christmas-meals :global(.menu-columns h3) {
+    margin-top: 0.5rem;
+  }
+  @media (max-width: 600px) {
+    .christmas-meals :global(.menu-columns) {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+  .christmas-meals :global(.timeline-tabs) {
+    display: flex;
+    gap: 0.4rem;
+    margin: 1rem 0 0.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .christmas-meals :global(.timeline-tabs button) {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    background: none;
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+  .christmas-meals :global(.timeline-tabs button[aria-selected="true"]) {
+    background: var(--color-heading);
+    border-color: var(--color-heading);
+    color: #fff;
+  }
+  .christmas-meals :global(.timeline-panel[hidden]) {
+    display: none;
+  }
+</style>
+
+<script>
+  // Markdown task lists render disabled checkboxes. Make the shopping list
+  // checkable and remember what's ticked in this browser.
+  const KEY = "seidel-family-christmas:checked";
+  document.addEventListener("astro:page-load", () => {
+    // Three-day / two-day prep tabs.
+    const tabs = [
+      ...document.querySelectorAll<HTMLButtonElement>(
+        ".christmas-meals .timeline-tabs button",
+      ),
+    ];
+    const panels = [
+      ...document.querySelectorAll<HTMLElement>(
+        ".christmas-meals .timeline-panel",
+      ),
+    ];
+    for (const tab of tabs) {
+      tab.addEventListener("click", () => {
+        for (const t of tabs)
+          t.setAttribute("aria-selected", String(t === tab));
+        for (const p of panels)
+          p.hidden = p.dataset.panel !== tab.dataset.panel;
+      });
+    }
+
+    const boxes = [
+      ...document.querySelectorAll<HTMLInputElement>(
+        ".christmas-meals .task-list-item input[type=checkbox]",
+      ),
+    ];
+    if (boxes.length === 0) return;
+    let saved: number[] = [];
+    try {
+      saved = JSON.parse(localStorage.getItem(KEY) ?? "[]");
+    } catch {}
+    boxes.forEach((box, i) => {
+      box.disabled = false;
+      box.checked = saved.includes(i);
+      box.addEventListener("change", () => {
+        const checked = boxes.flatMap((b, n) => (b.checked ? [n] : []));
+        try {
+          localStorage.setItem(KEY, JSON.stringify(checked));
+        } catch {}
+      });
+    });
+  });
+</script>
