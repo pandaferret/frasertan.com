@@ -191,15 +191,17 @@ Timeline:
 
 ### Spinach Hashbrown Brunch Casserole
 
-- [ ] Frozen hash browns, 1½ lb, labeled gluten-free
-- [ ] Cubed ham, 3 cups
-- [ ] Frozen chopped spinach, two 10 oz packages
-- [ ] Sour cream, 1 cup
-- [ ] Cream cheese, 3 oz
-- [ ] Eggs, 4
-- [ ] Onion, for ¼ cup finely diced
-- [ ] Red bell pepper, for ½ cup finely diced
-- [ ] Shredded cheese, enough to cover
+We double the casserole for Christmas morning. Amounts below are doubled.
+
+- [ ] Frozen hash browns, 3 lb, labeled gluten-free
+- [ ] Cubed ham, 6 cups
+- [ ] Frozen chopped spinach, four 10 oz packages
+- [ ] Sour cream, 2 cups
+- [ ] Cream cheese, 6 oz
+- [ ] Eggs, 8
+- [ ] Onion, for ½ cup finely diced
+- [ ] Red bell pepper, for 1 cup finely diced
+- [ ] Shredded cheese, enough to cover both
 
 </div>
 
