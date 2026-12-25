@@ -19,7 +19,7 @@ _Intro to come._
 
 ## Gluten-free swaps
 
-- **Swedish Meatballs:** use gluten-free bread crumbs in the meatballs, and swap the 2 tbsp flour in the sauce for 2¼ tbsp potato starch. Check that the beef broth and Worcestershire sauce are labeled gluten-free.
+- **Swedish Meatballs:** use gluten-free bread crumbs in the meatballs, and swap the 2 tbsp flour in the sauce for 2¼ tbsp potato starch or a GF thickener. Check that the beef broth and Worcestershire sauce are labeled gluten-free.
 - **Root Down Ham:** gluten-free as written.
 - **Peggy's Strawberry Romaine Salad:** gluten-free as written.
 - **Cardamom Bread:** _to come._
@@ -37,27 +37,29 @@ This covers the five Christmas Eve dishes that have recipes on the site, one lis
 
 ### Swedish Meatballs
 
-Meatballs:
+We double or triple the meatballs, but make only 1½ times the sour cream dill sauce. Amounts are given for both.
 
-- [ ] Ground beef, ½ lb
-- [ ] Ground pork, ½ lb
-- [ ] Ground veal, ½ lb
-- [ ] Onion, 1 small, for ¼ cup finely chopped
-- [ ] Gluten-free bread crumbs, ¼ cup
-- [ ] Half-and-half, ¼ cup
-- [ ] Fresh parsley, 3 tbsp chopped
-- [ ] Worcestershire sauce, 1 tsp, labeled gluten-free
-- [ ] Lemon, 1, for ½ tsp grated peel
-- [ ] Eggs, 2
+Meatballs (2x / 3x):
+
+- [ ] Ground beef, 1 lb / 1½ lb
+- [ ] Ground pork, 1 lb / 1½ lb
+- [ ] Ground veal, 1 lb / 1½ lb
+- [ ] Onion, for ½ cup / ¾ cup finely chopped
+- [ ] Gluten-free bread crumbs, ½ cup / ¾ cup
+- [ ] Half-and-half, ½ cup / ¾ cup
+- [ ] Fresh parsley, 6 tbsp / 9 tbsp chopped
+- [ ] Worcestershire sauce, 2 tsp / 1 tbsp, labeled gluten-free
+- [ ] Lemon, 1, for 1 tsp / 1½ tsp grated peel
+- [ ] Eggs, 4 / 6
 - [ ] Salt and ground allspice
 - [ ] Cooking spray and aluminum foil
 
-Sour cream dill sauce:
+Sour cream dill sauce (1½x):
 
-- [ ] Unsalted butter, 2 tbsp
-- [ ] Potato starch, 2¼ tbsp
-- [ ] Beef broth, 1½ cups, labeled gluten-free
-- [ ] Sour cream, ½ cup
+- [ ] Unsalted butter, 3 tbsp
+- [ ] Potato starch or a GF thickener, 3⅜ tbsp (3 tbsp plus 1⅛ tsp)
+- [ ] Beef broth, 2¼ cups, labeled gluten-free
+- [ ] Sour cream, ¾ cup
 - [ ] Salt, dried dillweed and ground nutmeg
 
 </div>
@@ -66,7 +68,7 @@ Sour cream dill sauce:
 
 ### Root Down Ham
 
-- [ ] Root Down smoked ham
+- [ ] Root Down smoked ham, 3 to 4 lb
 - [ ] Orange juice, 1 cup
 - [ ] Brown sugar, 1 cup
 
