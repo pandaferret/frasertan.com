@@ -152,6 +152,23 @@ Sour cream dill sauce (1½x):
 - You can bake the meatballs in batches at the same time as the rice pudding. At the rice pudding's 350°F, each batch of meatballs takes about 27 minutes instead of 22.
 - We add various green side dishes each year, so take your pick!
 
+Timeline:
+
+- **Ahead of time:** bake, slice and freeze the Cardamom Bread.
+- **Christmas Eve morning:** take the bread out to thaw, make the salad dressing, and combine the ambrosia's canned fruit, grapes and marshmallows. Refrigerate the dressing and the ambrosia.
+- **2:50 PM:** Mix and shape the meatballs. Preheat the oven to 375°F.
+- **3:00:** Cook the rice for the pudding.
+- **3:20:** First 3 pans of meatballs in at 375°F, for about 22 minutes.
+- **3:42:** Meatballs out. Turn the oven down to 350°F and put a kettle on for the water bath.
+- **3:45:** Simmer the orange juice and brown sugar into the glaze. Preheat the toaster oven to 325°F.
+- **3:50:** Rice pudding in for 1½ hours. Pan 4 of meatballs goes in with it, about 27 minutes.
+- **4:00:** Ham into the toaster oven. Glaze and baste it as it bakes. A 3 lb ham can wait until about 4:30.
+- **4:17:** Pan 5 in, done around 4:45.
+- **4:50:** Start simmering the potatiskorv.
+- **5:10:** Make the sour cream dill sauce, pour it over the meatballs and reheat them.
+- **5:20:** Rice pudding and ham out, and let the ham rest. Toss the salad. Finish the ambrosia with the apple, bananas, and the Cool Whip mixed with the yogurt.
+- **5:30:** Slice the ham and serve.
+
 </section>
 
 <section class="meal-panel" data-panel="christmas-morning" role="tabpanel" hidden>
