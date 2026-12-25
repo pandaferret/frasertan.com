@@ -12,7 +12,7 @@ _Intro to come._
 - [Swedish Meatballs](/recipes/swedish-meatballs/)
 - Patatas Curve
 - [Root Down Ham](/recipes/root-down-ham/)
-- Rice Pudding
+- [Rice Pudding](/recipes/rice-pudding/)
 - [Ambrosia](/recipes/ambrosia/)
 - [Peggy's Strawberry Romaine Salad](/recipes/strawberry-romaine-salad/)
 - [Cardamom Bread](/recipes/cardamom-bread/)
@@ -24,7 +24,7 @@ _Intro to come._
 - **Peggy's Strawberry Romaine Salad:** gluten-free as written.
 - **Cardamom Bread:** _to come._
 - **Patatas Curve:** _to come._
-- **Rice Pudding:** _to come._
+- **Rice Pudding:** gluten-free as written.
 - **Ambrosia:** gluten-free as written.
 
 ## Shopping list
@@ -91,6 +91,21 @@ Sour cream dill sauce (1½x):
 
 <div class="shop-section">
 
+### Rice Pudding
+
+- [ ] Rice, 1 cup uncooked
+- [ ] Eggs, 5
+- [ ] Whole milk, 4 cups
+- [ ] Granulated sugar, ¾ cup
+- [ ] Almond extract, 2 tsp
+- [ ] Vanilla extract, 1 tsp
+- [ ] Whole almond, 1
+- [ ] Salt, ground nutmeg and cinnamon
+
+</div>
+
+<div class="shop-section">
+
 ### Ambrosia
 
 - [ ] Fruit cocktail, 1 large can
@@ -123,7 +138,7 @@ Sour cream dill sauce (1½x):
 
 </div>
 
-## Cooking timeline
+## Cooking notes
 
 _To come._
 
@@ -145,7 +160,7 @@ _To come._
 
 _To come._
 
-## Cooking timeline
+## Cooking notes
 
 _To come._
 
