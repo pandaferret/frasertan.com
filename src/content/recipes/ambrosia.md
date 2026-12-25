@@ -5,7 +5,7 @@ prep: "15 min"
 yield: "Serves 8"
 added: 2026-12-24
 categories:
-  - Salads
+  - Side Dishes
 tags:
   - Seasonal Treats
   - Christmas
