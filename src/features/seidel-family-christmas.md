@@ -1,13 +1,60 @@
 _Intro to come._
 
-## The menu
+<div class="meal-tabs" role="tablist" aria-label="Meals">
+<button type="button" role="tab" aria-selected="true" data-panel="christmas-eve">Christmas Eve</button>
+<button type="button" role="tab" aria-selected="false" data-panel="christmas-morning">Christmas Morning</button>
+</div>
 
-_Menus to come._
+<section class="meal-panel" data-panel="christmas-eve" role="tabpanel">
+
+## Menu
+
+- [Swedish Meatballs](/recipes/swedish-meatballs/)
+- Patatas Curve
+- [Root Down Ham](/recipes/root-down-ham/)
+- Rice Pudding
+- Ambrosia
+- [Peggy's Strawberry Romaine Salad](/recipes/strawberry-romaine-salad/)
+- [Cardamom Bread](/recipes/cardamom-bread/)
+
+## Gluten-free swaps
+
+- **Swedish Meatballs:** use gluten-free bread crumbs in the meatballs, and swap the 2 tbsp flour in the sauce for 2¼ tbsp potato starch. Check that the beef broth and Worcestershire sauce are labeled gluten-free.
+- **Root Down Ham:** gluten-free as written.
+- **Peggy's Strawberry Romaine Salad:** gluten-free as written.
+- **Cardamom Bread:** _to come._
+- **Patatas Curve:** _to come._
+- **Rice Pudding:** _to come._
+- **Ambrosia:** _to come._
 
 ## Shopping list
 
-_Shopping list to come, once the menus are set._
+_To come._
 
 ## Cooking timeline
 
-_Timeline to come, once the menus are set._
+_To come._
+
+</section>
+
+<section class="meal-panel" data-panel="christmas-morning" role="tabpanel" hidden>
+
+## Menu
+
+- Fresh OK Mimosas
+- Breakfast Casserole
+
+## Gluten-free swaps
+
+- **Fresh OK Mimosas:** _to come._
+- **Breakfast Casserole:** _to come._
+
+## Shopping list
+
+_To come._
+
+## Cooking timeline
+
+_To come._
+
+</section>

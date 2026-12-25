@@ -73,14 +73,16 @@ import { Content } from "../features/seidel-family-christmas.md";
       gap: 0;
     }
   }
-  .christmas-meals :global(.timeline-tabs) {
+  .christmas-meals :global(.timeline-tabs),
+  .christmas-meals :global(.meal-tabs) {
     display: flex;
     gap: 0.4rem;
     margin: 1rem 0 0.5rem;
     padding-bottom: 0.75rem;
     border-bottom: 1px solid var(--color-border);
   }
-  .christmas-meals :global(.timeline-tabs button) {
+  .christmas-meals :global(.timeline-tabs button),
+  .christmas-meals :global(.meal-tabs button) {
     padding: 0.3rem 0.9rem;
     border: 1px solid var(--color-border);
     border-radius: 20px;
@@ -90,12 +92,14 @@ import { Content } from "../features/seidel-family-christmas.md";
     color: var(--color-text);
     cursor: pointer;
   }
-  .christmas-meals :global(.timeline-tabs button[aria-selected="true"]) {
+  .christmas-meals :global(.timeline-tabs button[aria-selected="true"]),
+  .christmas-meals :global(.meal-tabs button[aria-selected="true"]) {
     background: var(--color-heading);
     border-color: var(--color-heading);
     color: #fff;
   }
-  .christmas-meals :global(.timeline-panel[hidden]) {
+  .christmas-meals :global(.timeline-panel[hidden]),
+  .christmas-meals :global(.meal-panel[hidden]) {
     display: none;
   }
 </style>
@@ -105,6 +109,29 @@ import { Content } from "../features/seidel-family-christmas.md";
   // checkable and remember what's ticked in this browser.
   const KEY = "seidel-family-christmas:checked";
   document.addEventListener("astro:page-load", () => {
+    // One tab per meal; the open meal is kept in the URL hash.
+    const mealTabs = [
+      ...document.querySelectorAll<HTMLButtonElement>(
+        ".christmas-meals .meal-tabs button",
+      ),
+    ];
+    const mealPanels = [
+      ...document.querySelectorAll<HTMLElement>(".christmas-meals .meal-panel"),
+    ];
+    const showMeal = (id: string) => {
+      if (!mealTabs.some((t) => t.dataset.panel === id)) return;
+      for (const t of mealTabs)
+        t.setAttribute("aria-selected", String(t.dataset.panel === id));
+      for (const p of mealPanels) p.hidden = p.dataset.panel !== id;
+    };
+    for (const tab of mealTabs) {
+      tab.addEventListener("click", () => {
+        showMeal(tab.dataset.panel!);
+        history.replaceState(null, "", `#${tab.dataset.panel}`);
+      });
+    }
+    showMeal(location.hash.slice(1));
+
     // Three-day / two-day prep tabs.
     const tabs = [
       ...document.querySelectorAll<HTMLButtonElement>(
