@@ -1,5 +1,3 @@
-_Intro to come._
-
 <div class="meal-tabs" role="tablist" aria-label="Meals">
 <button type="button" role="tab" aria-selected="true" data-panel="christmas-eve">Christmas Eve</button>
 <button type="button" role="tab" aria-selected="false" data-panel="christmas-morning">Christmas Morning</button>
