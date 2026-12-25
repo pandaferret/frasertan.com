@@ -10,6 +10,8 @@ categories:
 source:
   name: "Peggy"
 tags:
+  - Seasonal Treats
+  - Christmas
   - Make Ahead
 dietary:
   - GF*
