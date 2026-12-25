@@ -7,6 +7,7 @@ added: 2026-12-24
 categories:
   - Salads
 tags:
+  - Seasonal Treats
   - Christmas
   - Make Ahead
 dietary:
